@@ -3,6 +3,7 @@ import pytest
 from ingestion import hn
 from ingestion.load import load_raw
 import requests
+import pandera.pandas as pa
 
 def make_story(story_id, **overrides):
     """Build one fake HN story. Each test only gives the fields it wants to change."""
@@ -129,3 +130,9 @@ def test_gives_up_after_too_many_failures(monkeypatch):
 
     with pytest.raises(requests.exceptions.ConnectionError):
         hn.fetch_window(FlakySession(failures=10), 0, 3600)
+
+def test_negative_points_are_blocked_before_loading(tmp_path):
+    db = str(tmp_path / "test.duckdb")
+
+    with pytest.raises(pa.errors.SchemaErrors):
+        load_raw([make_story("1", points=-5)], db)
