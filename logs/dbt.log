@@ -2123,3 +2123,1623 @@ having count(*) > 1
 [0m09:33:48.324663 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C211E71C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C1921A2E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C1E847A70>]}
 [0m09:33:48.325382 [debug] [MainThread]: Flushing usage events
 [0m09:33:49.198521 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:44:36.910343 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF2295FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF4937ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF4937B10>]}
+
+
+============================== 19:44:36.976782 | 9d19c641-339b-467b-b862-cdd672c74239 ==============================
+[0m19:44:36.976782 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:44:36.978980 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'E:\\ING5\\DataOps\\dataops-tech-trends', 'invocation_command': 'dbt build', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'E:\\ING5\\DataOps\\dataops-tech-trends\\logs'}
+[0m19:44:38.060862 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF27D2060>]}
+[0m19:44:38.449737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF48CA690>]}
+[0m19:44:38.477373 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:44:39.763794 [debug] [MainThread]: checksum: 5cf91663ae8714f1da76719ee10747bdef7eecc369445ef8b9a85a7df655b877, vars: {}, profile: tech_trends, target: dev, version: 1.12.7
+[0m19:44:43.491637 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 3 files added, 0 files changed.
+[0m19:44:43.493333 [debug] [MainThread]: Partial parsing: added file: tech_trends://models\marts\stories_per_day.sql
+[0m19:44:43.494738 [debug] [MainThread]: Partial parsing: added file: tech_trends://models\marts\assert_yesterday_is_complete.sql
+[0m19:44:43.495931 [debug] [MainThread]: Partial parsing: added file: tech_trends://models\intermediate\int_hn_stories_checked.sql
+[0m19:44:43.498236 [debug] [MainThread]: Partial parsing: deleted file: tech_trends://models\staging\int_hn_stories_checked.sql
+[0m19:44:45.941053 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF5002C50>]}
+[0m19:44:46.318510 [debug] [MainThread]: Wrote artifact WritableManifest to E:\ING5\DataOps\dataops-tech-trends\target\manifest.json
+[0m19:44:46.326822 [debug] [MainThread]: Wrote artifact SemanticManifest to E:\ING5\DataOps\dataops-tech-trends\target\semantic_manifest.json
+[0m19:44:46.499478 [debug] [MainThread]: Wrote artifact OsiDocument to E:\ING5\DataOps\dataops-tech-trends\target\osi_document.json
+[0m19:44:46.691315 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF6510AA0>]}
+[0m19:44:46.693006 [info ] [MainThread]: Found 7 models, 6 data tests, 1 source, 511 macros
+[0m19:44:46.700588 [info ] [MainThread]: 
+[0m19:44:46.703020 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:44:46.704704 [info ] [MainThread]: 
+[0m19:44:46.707407 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m19:44:46.730892 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m19:44:55.193249 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m19:44:55.195307 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m19:44:55.196980 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:44:55.310328 [debug] [ThreadPool]: SQL status: OK in 0.113 seconds
+[0m19:44:55.313751 [debug] [ThreadPool]: On list_warehouse: Close
+[0m19:44:55.315758 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m19:44:55.317245 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m19:44:55.334342 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m19:44:55.335416 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m19:44:55.336186 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m19:44:55.349133 [debug] [ThreadPool]: SQL status: OK in 0.013 seconds
+[0m19:44:55.352661 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m19:44:55.353568 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m19:44:55.355063 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:44:55.356070 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m19:44:55.356889 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m19:44:55.358504 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:44:55.360760 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m19:44:55.361644 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m19:44:55.362399 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m19:44:55.363860 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:44:55.364733 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m19:44:55.369550 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m19:44:55.381308 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m19:44:55.382277 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m19:44:55.383005 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:44:55.384573 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:44:55.385454 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m19:44:55.386240 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m19:44:55.421494 [debug] [ThreadPool]: SQL status: OK in 0.034 seconds
+[0m19:44:55.425203 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m19:44:55.426923 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m19:44:55.432631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF4F73310>]}
+[0m19:44:55.434702 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:44:55.436209 [debug] [MainThread]: On master: BEGIN
+[0m19:44:55.437652 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:44:55.440087 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m19:44:55.441647 [debug] [MainThread]: On master: COMMIT
+[0m19:44:55.443203 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:44:55.444675 [debug] [MainThread]: On master: COMMIT
+[0m19:44:55.447113 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m19:44:55.448678 [debug] [MainThread]: On master: Close
+[0m19:44:55.466217 [debug] [Thread-1 (]: Began running node model.tech_trends.stg_hn_stories
+[0m19:44:55.468991 [info ] [Thread-1 (]: 1 of 13 START sql view model main.stg_hn_stories ............................... [RUN]
+[0m19:44:55.472028 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.tech_trends.stg_hn_stories'
+[0m19:44:55.474163 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stg_hn_stories
+[0m19:44:55.491856 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stg_hn_stories"
+[0m19:44:55.494515 [debug] [Thread-1 (]: Began executing node model.tech_trends.stg_hn_stories
+[0m19:44:55.497836 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.498904 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+select database_name, type from duckdb_databases()
+[0m19:44:55.499834 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m19:44:55.504229 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m19:44:55.509903 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.511973 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m19:44:55.530372 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m19:44:55.653820 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stg_hn_stories"
+[0m19:44:55.657696 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.659732 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: BEGIN
+[0m19:44:55.662575 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:55.664744 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.666789 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+  
+  create view "warehouse"."main"."stg_hn_stories__dbt_tmp" as (
+    -- Staging: repair what can be repaired. No row is removed here.
+select
+    story_id,
+    nullif(trim(title), '')   as title,
+    url,
+    author,
+    points,
+    num_comments,
+    created_at,
+    _loaded_at
+from "warehouse"."raw"."hn_stories"
+  );
+
+[0m19:44:55.671064 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:55.686303 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.687865 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+alter view "warehouse"."main"."stg_hn_stories" rename to "stg_hn_stories__dbt_backup"
+[0m19:44:55.689865 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:55.699078 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.701214 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+alter view "warehouse"."main"."stg_hn_stories__dbt_tmp" rename to "stg_hn_stories"
+[0m19:44:55.704396 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:55.772221 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: COMMIT
+[0m19:44:55.774262 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.776058 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: COMMIT
+[0m19:44:55.806127 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m19:44:55.828132 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m19:44:55.830233 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+      drop view if exists "warehouse"."main"."stg_hn_stories__dbt_backup" cascade
+    
+[0m19:44:55.863073 [debug] [Thread-1 (]: SQL status: OK in 0.031 seconds
+[0m19:44:55.871401 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: Close
+[0m19:44:55.878876 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF6926750>]}
+[0m19:44:55.880920 [info ] [Thread-1 (]: 1 of 13 OK created sql view model main.stg_hn_stories .......................... [[32mOK[0m in 0.40s]
+[0m19:44:55.884229 [debug] [Thread-1 (]: Finished running node model.tech_trends.stg_hn_stories
+[0m19:44:55.887403 [debug] [Thread-1 (]: Began running node model.tech_trends.int_hn_stories_checked
+[0m19:44:55.890182 [info ] [Thread-1 (]: 2 of 13 START sql view model main.int_hn_stories_checked ....................... [RUN]
+[0m19:44:55.893212 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stg_hn_stories, now model.tech_trends.int_hn_stories_checked)
+[0m19:44:55.895388 [debug] [Thread-1 (]: Began compiling node model.tech_trends.int_hn_stories_checked
+[0m19:44:55.904657 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.int_hn_stories_checked"
+[0m19:44:55.930208 [debug] [Thread-1 (]: Began executing node model.tech_trends.int_hn_stories_checked
+[0m19:44:55.942926 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.int_hn_stories_checked"
+[0m19:44:55.947025 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:55.948378 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: BEGIN
+[0m19:44:55.949427 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:55.951413 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:55.952504 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:55.953773 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+
+  
+  create view "warehouse"."main"."int_hn_stories_checked__dbt_tmp" as (
+    -- Quality rules. The first rule that matches wins.
+select
+    *,
+    case
+        when title is null                                      then 'missing_title'
+        when points is null or points < 0                       then 'invalid_points'
+        when num_comments < 0                                   then 'invalid_comments'
+        when created_at is null
+          or created_at > timezone('UTC', current_timestamp) + interval 1 hour
+                                                                then 'invalid_date'
+    end as reject_reason
+from "warehouse"."main"."stg_hn_stories"
+  );
+
+[0m19:44:55.991119 [debug] [Thread-1 (]: SQL status: OK in 0.036 seconds
+[0m19:44:56.001158 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:56.003301 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+alter view "warehouse"."main"."int_hn_stories_checked" rename to "int_hn_stories_checked__dbt_backup"
+[0m19:44:56.006713 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.016362 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:56.018508 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+alter view "warehouse"."main"."int_hn_stories_checked__dbt_tmp" rename to "int_hn_stories_checked"
+[0m19:44:56.021568 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.029582 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: COMMIT
+[0m19:44:56.031515 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:56.033400 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: COMMIT
+[0m19:44:56.065960 [debug] [Thread-1 (]: SQL status: OK in 0.031 seconds
+[0m19:44:56.070874 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m19:44:56.071927 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+
+      drop view if exists "warehouse"."main"."int_hn_stories_checked__dbt_backup" cascade
+    
+[0m19:44:56.101626 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m19:44:56.107739 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: Close
+[0m19:44:56.110270 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF68ACDD0>]}
+[0m19:44:56.113099 [info ] [Thread-1 (]: 2 of 13 OK created sql view model main.int_hn_stories_checked .................. [[32mOK[0m in 0.22s]
+[0m19:44:56.116241 [debug] [Thread-1 (]: Finished running node model.tech_trends.int_hn_stories_checked
+[0m19:44:56.119198 [debug] [Thread-1 (]: Began running node test.tech_trends.assert_reject_rate_below_20_percent
+[0m19:44:56.121049 [info ] [Thread-1 (]: 3 of 13 START test assert_reject_rate_below_20_percent ......................... [RUN]
+[0m19:44:56.123460 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.int_hn_stories_checked, now test.tech_trends.assert_reject_rate_below_20_percent)
+[0m19:44:56.125350 [debug] [Thread-1 (]: Began compiling node test.tech_trends.assert_reject_rate_below_20_percent
+[0m19:44:56.129944 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m19:44:56.132628 [debug] [Thread-1 (]: Began executing node test.tech_trends.assert_reject_rate_below_20_percent
+[0m19:44:56.135920 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m19:44:56.136973 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_reject_rate_below_20_percent"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m19:44:56.137877 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:56.140932 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:56.200651 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m19:44:56.203997 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m19:44:56.205379 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: BEGIN
+[0m19:44:56.206959 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.207922 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m19:44:56.208867 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_reject_rate_below_20_percent"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Stop the chain if more than 20 % of the rows were rejected.
+select
+    count(*) filter (where reject_reason is not null) as n_rejected,
+    count(*) as n_total
+from "warehouse"."main"."int_hn_stories_checked"
+having count(*) filter (where reject_reason is not null) > 0.20 * count(*)
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:56.271436 [debug] [Thread-1 (]: SQL status: OK in 0.061 seconds
+[0m19:44:56.286144 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: ROLLBACK
+[0m19:44:56.288919 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: Close
+[0m19:44:56.291940 [info ] [Thread-1 (]: 3 of 13 PASS assert_reject_rate_below_20_percent ............................... [[32mPASS[0m in 0.17s]
+[0m19:44:56.295581 [debug] [Thread-1 (]: Finished running node test.tech_trends.assert_reject_rate_below_20_percent
+[0m19:44:56.298507 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_clean
+[0m19:44:56.299953 [info ] [Thread-1 (]: 4 of 13 START sql table model main.stories_clean ............................... [RUN]
+[0m19:44:56.303005 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.assert_reject_rate_below_20_percent, now model.tech_trends.stories_clean)
+[0m19:44:56.304985 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_clean
+[0m19:44:56.313071 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_clean"
+[0m19:44:56.316516 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_clean
+[0m19:44:56.530588 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_clean"
+[0m19:44:56.533749 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.535750 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: BEGIN
+[0m19:44:56.536828 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:56.538852 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:56.540964 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.542988 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_clean__dbt_tmp"
+  
+    
+    as (
+      select * exclude (reject_reason)
+from "warehouse"."main"."int_hn_stories_checked"
+where reject_reason is null
+    );
+    
+  
+[0m19:44:56.566094 [debug] [Thread-1 (]: SQL status: OK in 0.021 seconds
+[0m19:44:56.589662 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.591679 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_clean'
+  
+[0m19:44:56.595681 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:56.620143 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.622278 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+alter table "warehouse"."main"."stories_clean" rename to "stories_clean__dbt_backup"
+[0m19:44:56.625382 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.635180 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.637632 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+alter table "warehouse"."main"."stories_clean__dbt_tmp" rename to "stories_clean"
+[0m19:44:56.641000 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.673939 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: COMMIT
+[0m19:44:56.675800 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.677317 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: COMMIT
+[0m19:44:56.737526 [debug] [Thread-1 (]: SQL status: OK in 0.059 seconds
+[0m19:44:56.744217 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m19:44:56.745274 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+      drop table if exists "warehouse"."main"."stories_clean__dbt_backup" cascade
+    
+[0m19:44:56.852441 [debug] [Thread-1 (]: SQL status: OK in 0.106 seconds
+[0m19:44:56.859201 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: Close
+[0m19:44:56.862162 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF6550310>]}
+[0m19:44:56.865228 [info ] [Thread-1 (]: 4 of 13 OK created sql table model main.stories_clean .......................... [[32mOK[0m in 0.56s]
+[0m19:44:56.869152 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_clean
+[0m19:44:56.870844 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_rejected
+[0m19:44:56.873093 [info ] [Thread-1 (]: 5 of 13 START sql table model main.stories_rejected ............................ [RUN]
+[0m19:44:56.876395 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_clean, now model.tech_trends.stories_rejected)
+[0m19:44:56.878506 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_rejected
+[0m19:44:56.887721 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_rejected"
+[0m19:44:56.891742 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_rejected
+[0m19:44:56.907899 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_rejected"
+[0m19:44:56.911667 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.913874 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: BEGIN
+[0m19:44:56.915819 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:56.918844 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:56.921058 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.923301 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_rejected__dbt_tmp"
+  
+    
+    as (
+      select *
+from "warehouse"."main"."int_hn_stories_checked"
+where reject_reason is not null
+    );
+    
+  
+[0m19:44:56.937980 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m19:44:56.942609 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.944054 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_rejected'
+  
+[0m19:44:56.946927 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.961308 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.963006 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+alter table "warehouse"."main"."stories_rejected" rename to "stories_rejected__dbt_backup"
+[0m19:44:56.966169 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.977015 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.979117 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+alter table "warehouse"."main"."stories_rejected__dbt_tmp" rename to "stories_rejected"
+[0m19:44:56.982241 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:56.989916 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: COMMIT
+[0m19:44:56.991336 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:56.992569 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: COMMIT
+[0m19:44:57.031406 [debug] [Thread-1 (]: SQL status: OK in 0.037 seconds
+[0m19:44:57.040160 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m19:44:57.042381 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+      drop table if exists "warehouse"."main"."stories_rejected__dbt_backup" cascade
+    
+[0m19:44:57.077874 [debug] [Thread-1 (]: SQL status: OK in 0.033 seconds
+[0m19:44:57.082870 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: Close
+[0m19:44:57.084945 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF688CF50>]}
+[0m19:44:57.086553 [info ] [Thread-1 (]: 5 of 13 OK created sql table model main.stories_rejected ....................... [[32mOK[0m in 0.21s]
+[0m19:44:57.089374 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_rejected
+[0m19:44:57.091323 [debug] [Thread-1 (]: Began running node test.tech_trends.assert_points_non_negative
+[0m19:44:57.093070 [info ] [Thread-1 (]: 6 of 13 START test assert_points_non_negative .................................. [RUN]
+[0m19:44:57.095096 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_rejected, now test.tech_trends.assert_points_non_negative)
+[0m19:44:57.097242 [debug] [Thread-1 (]: Began compiling node test.tech_trends.assert_points_non_negative
+[0m19:44:57.104803 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.assert_points_non_negative"
+[0m19:44:57.108076 [debug] [Thread-1 (]: Began executing node test.tech_trends.assert_points_non_negative
+[0m19:44:57.116321 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.assert_points_non_negative"
+[0m19:44:57.119944 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_points_non_negative"
+[0m19:44:57.121926 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: BEGIN
+[0m19:44:57.123659 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.126318 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.128418 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_points_non_negative"
+[0m19:44:57.130447 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_points_non_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- A data test passes when it returns no rows.
+select story_id, points
+from "warehouse"."main"."stories_clean"
+where points < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:57.135073 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:57.141432 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: ROLLBACK
+[0m19:44:57.144067 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: Close
+[0m19:44:57.146963 [info ] [Thread-1 (]: 6 of 13 PASS assert_points_non_negative ........................................ [[32mPASS[0m in 0.05s]
+[0m19:44:57.150459 [debug] [Thread-1 (]: Finished running node test.tech_trends.assert_points_non_negative
+[0m19:44:57.152434 [debug] [Thread-1 (]: Began running node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m19:44:57.154255 [info ] [Thread-1 (]: 7 of 13 START test not_null_stories_clean_story_id ............................. [RUN]
+[0m19:44:57.156707 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.assert_points_non_negative, now test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e)
+[0m19:44:57.158876 [debug] [Thread-1 (]: Began compiling node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m19:44:57.220548 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m19:44:57.223434 [debug] [Thread-1 (]: Began executing node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m19:44:57.228840 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m19:44:57.232107 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m19:44:57.233792 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: BEGIN
+[0m19:44:57.235614 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.237865 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.239528 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m19:44:57.240510 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select story_id
+from "warehouse"."main"."stories_clean"
+where story_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:57.243828 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.250333 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: ROLLBACK
+[0m19:44:57.253070 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: Close
+[0m19:44:57.255075 [info ] [Thread-1 (]: 7 of 13 PASS not_null_stories_clean_story_id ................................... [[32mPASS[0m in 0.10s]
+[0m19:44:57.258028 [debug] [Thread-1 (]: Finished running node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m19:44:57.260233 [debug] [Thread-1 (]: Began running node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m19:44:57.262535 [info ] [Thread-1 (]: 8 of 13 START test not_null_stories_clean_title ................................ [RUN]
+[0m19:44:57.265220 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e, now test.tech_trends.not_null_stories_clean_title.3f8531e10d)
+[0m19:44:57.267611 [debug] [Thread-1 (]: Began compiling node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m19:44:57.291486 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m19:44:57.294552 [debug] [Thread-1 (]: Began executing node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m19:44:57.300056 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m19:44:57.303663 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m19:44:57.305427 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: BEGIN
+[0m19:44:57.306708 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.309120 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.311076 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m19:44:57.312931 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.not_null_stories_clean_title.3f8531e10d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select title
+from "warehouse"."main"."stories_clean"
+where title is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:57.317428 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.323913 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: ROLLBACK
+[0m19:44:57.326670 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: Close
+[0m19:44:57.329485 [info ] [Thread-1 (]: 8 of 13 PASS not_null_stories_clean_title ...................................... [[32mPASS[0m in 0.06s]
+[0m19:44:57.332739 [debug] [Thread-1 (]: Finished running node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m19:44:57.335090 [debug] [Thread-1 (]: Began running node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m19:44:57.337277 [info ] [Thread-1 (]: 9 of 13 START test unique_stories_clean_story_id ............................... [RUN]
+[0m19:44:57.340037 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.not_null_stories_clean_title.3f8531e10d, now test.tech_trends.unique_stories_clean_story_id.1714b62585)
+[0m19:44:57.341695 [debug] [Thread-1 (]: Began compiling node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m19:44:57.373714 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m19:44:57.376675 [debug] [Thread-1 (]: Began executing node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m19:44:57.383405 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m19:44:57.386967 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m19:44:57.389284 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: BEGIN
+[0m19:44:57.391233 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.393856 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:57.395808 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m19:44:57.397837 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.unique_stories_clean_story_id.1714b62585"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    story_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."stories_clean"
+where story_id is not null
+group by story_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:57.478985 [debug] [Thread-1 (]: SQL status: OK in 0.079 seconds
+[0m19:44:57.482982 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: ROLLBACK
+[0m19:44:57.485201 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: Close
+[0m19:44:57.487241 [info ] [Thread-1 (]: 9 of 13 PASS unique_stories_clean_story_id ..................................... [[32mPASS[0m in 0.15s]
+[0m19:44:57.489630 [debug] [Thread-1 (]: Finished running node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m19:44:57.491848 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_by_hour
+[0m19:44:57.493409 [info ] [Thread-1 (]: 10 of 13 START sql table model main.stories_by_hour ............................ [RUN]
+[0m19:44:57.495610 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.unique_stories_clean_story_id.1714b62585, now model.tech_trends.stories_by_hour)
+[0m19:44:57.497675 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_by_hour
+[0m19:44:57.505789 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_by_hour"
+[0m19:44:57.509332 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_by_hour
+[0m19:44:57.524077 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_by_hour"
+[0m19:44:57.527638 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.529762 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: BEGIN
+[0m19:44:57.531585 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.534763 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:57.537049 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.539043 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_by_hour__dbt_tmp"
+  
+    
+    as (
+      select
+    hour(created_at)            as hour_utc,
+    count(*)                    as n_stories,
+    round(avg(points), 1)       as avg_points,
+    round(avg(num_comments), 1) as avg_comments
+from "warehouse"."main"."stories_clean"
+group by 1
+order by 1
+    );
+    
+  
+[0m19:44:57.574361 [debug] [Thread-1 (]: SQL status: OK in 0.033 seconds
+[0m19:44:57.579777 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.581859 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_by_hour'
+  
+[0m19:44:57.586118 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.597785 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.599842 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+alter table "warehouse"."main"."stories_by_hour" rename to "stories_by_hour__dbt_backup"
+[0m19:44:57.603131 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:57.613273 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.615236 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+alter table "warehouse"."main"."stories_by_hour__dbt_tmp" rename to "stories_by_hour"
+[0m19:44:57.618510 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:57.629814 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: COMMIT
+[0m19:44:57.631895 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.633679 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: COMMIT
+[0m19:44:57.672226 [debug] [Thread-1 (]: SQL status: OK in 0.037 seconds
+[0m19:44:57.677020 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m19:44:57.678065 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+      drop table if exists "warehouse"."main"."stories_by_hour__dbt_backup" cascade
+    
+[0m19:44:57.707680 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m19:44:57.713859 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: Close
+[0m19:44:57.716539 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF67FF3D0>]}
+[0m19:44:57.719729 [info ] [Thread-1 (]: 10 of 13 OK created sql table model main.stories_by_hour ....................... [[32mOK[0m in 0.22s]
+[0m19:44:57.723273 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_by_hour
+[0m19:44:57.725085 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_per_day
+[0m19:44:57.726834 [info ] [Thread-1 (]: 11 of 13 START sql table model main.stories_per_day ............................ [RUN]
+[0m19:44:57.728996 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_by_hour, now model.tech_trends.stories_per_day)
+[0m19:44:57.731294 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_per_day
+[0m19:44:57.737117 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_per_day"
+[0m19:44:57.740140 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_per_day
+[0m19:44:57.747806 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_per_day"
+[0m19:44:57.763576 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m19:44:57.765135 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: BEGIN
+[0m19:44:57.766111 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.768105 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.769366 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m19:44:57.771221 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_per_day__dbt_tmp"
+  
+    
+    as (
+      -- One row per day (UTC): how many stories passed the quality rules.
+select
+    cast(created_at as date)    as day,
+    count(*)                    as n_stories,
+    round(avg(points), 1)       as avg_points
+from "warehouse"."main"."stories_clean"
+group by 1
+order by 1
+    );
+    
+  
+[0m19:44:57.789607 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m19:44:57.795385 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m19:44:57.796789 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+alter table "warehouse"."main"."stories_per_day__dbt_tmp" rename to "stories_per_day"
+[0m19:44:57.798978 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:57.804783 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: COMMIT
+[0m19:44:57.806188 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m19:44:57.807138 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: COMMIT
+[0m19:44:57.843360 [debug] [Thread-1 (]: SQL status: OK in 0.035 seconds
+[0m19:44:57.848811 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m19:44:57.849998 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+
+      drop table if exists "warehouse"."main"."stories_per_day__dbt_backup" cascade
+    
+[0m19:44:57.852091 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:57.855495 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: Close
+[0m19:44:57.856932 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF655F3F0>]}
+[0m19:44:57.858489 [info ] [Thread-1 (]: 11 of 13 OK created sql table model main.stories_per_day ....................... [[32mOK[0m in 0.13s]
+[0m19:44:57.861211 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_per_day
+[0m19:44:57.863397 [debug] [Thread-1 (]: Began running node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m19:44:57.865768 [info ] [Thread-1 (]: 12 of 13 START test unique_stories_by_hour_hour_utc ............................ [RUN]
+[0m19:44:57.868385 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_per_day, now test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52)
+[0m19:44:57.870405 [debug] [Thread-1 (]: Began compiling node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m19:44:57.899093 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m19:44:57.902423 [debug] [Thread-1 (]: Began executing node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m19:44:57.907368 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m19:44:57.910329 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m19:44:57.911846 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: BEGIN
+[0m19:44:57.912852 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.914503 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:44:57.915450 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m19:44:57.916367 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    hour_utc as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."stories_by_hour"
+where hour_utc is not null
+group by hour_utc
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:44:57.919943 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:57.923671 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: ROLLBACK
+[0m19:44:57.925349 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: Close
+[0m19:44:57.926949 [info ] [Thread-1 (]: 12 of 13 PASS unique_stories_by_hour_hour_utc .................................. [[32mPASS[0m in 0.06s]
+[0m19:44:57.929754 [debug] [Thread-1 (]: Finished running node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m19:44:57.931841 [debug] [Thread-1 (]: Began running node model.tech_trends.assert_yesterday_is_complete
+[0m19:44:57.933863 [info ] [Thread-1 (]: 13 of 13 START sql table model main.assert_yesterday_is_complete ............... [RUN]
+[0m19:44:57.935831 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52, now model.tech_trends.assert_yesterday_is_complete)
+[0m19:44:57.937933 [debug] [Thread-1 (]: Began compiling node model.tech_trends.assert_yesterday_is_complete
+[0m19:44:57.946888 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:57.951272 [debug] [Thread-1 (]: Began executing node model.tech_trends.assert_yesterday_is_complete
+[0m19:44:57.959773 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:57.963587 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:57.965590 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: BEGIN
+[0m19:44:57.967406 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:44:57.970170 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m19:44:57.972019 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:57.973946 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+
+    
+
+    create  table
+      "warehouse"."main"."assert_yesterday_is_complete__dbt_tmp"
+  
+    
+    as (
+      
+-- Completeness: yesterday (UTC) must have at least 500 stories.
+-- The test fails (returns a row) if yesterday is missing or too small.
+select
+    current_date - 1                       as day,
+    coalesce(max(n_stories), 0)            as n_stories
+from "warehouse"."main"."stories_per_day"
+where day = current_date - 1
+having coalesce(max(n_stories), 0) < 500
+    );
+    
+  
+[0m19:44:57.980782 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m19:44:57.990645 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:57.992656 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+alter table "warehouse"."main"."assert_yesterday_is_complete__dbt_tmp" rename to "assert_yesterday_is_complete"
+[0m19:44:57.995730 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:58.003661 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: COMMIT
+[0m19:44:58.005711 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:58.007723 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: COMMIT
+[0m19:44:58.035064 [debug] [Thread-1 (]: SQL status: OK in 0.025 seconds
+[0m19:44:58.044961 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m19:44:58.047055 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+
+      drop table if exists "warehouse"."main"."assert_yesterday_is_complete__dbt_backup" cascade
+    
+[0m19:44:58.049885 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:44:58.056354 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: Close
+[0m19:44:58.059056 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9d19c641-339b-467b-b862-cdd672c74239', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF697E1B0>]}
+[0m19:44:58.061914 [info ] [Thread-1 (]: 13 of 13 OK created sql table model main.assert_yesterday_is_complete .......... [[32mOK[0m in 0.12s]
+[0m19:44:58.065212 [debug] [Thread-1 (]: Finished running node model.tech_trends.assert_yesterday_is_complete
+[0m19:44:58.069167 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:44:58.070135 [debug] [MainThread]: On master: BEGIN
+[0m19:44:58.070904 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m19:44:58.072392 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m19:44:58.073254 [debug] [MainThread]: On master: COMMIT
+[0m19:44:58.074054 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:44:58.074789 [debug] [MainThread]: On master: COMMIT
+[0m19:44:58.076321 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m19:44:58.077303 [debug] [MainThread]: On master: Close
+[0m19:44:58.079075 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:44:58.079971 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m19:44:58.080683 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m19:44:58.081362 [debug] [MainThread]: Connection 'model.tech_trends.assert_yesterday_is_complete' was properly closed.
+[0m19:44:58.082320 [info ] [MainThread]: 
+[0m19:44:58.083834 [info ] [MainThread]: Finished running 5 table models, 6 data tests, 2 view models in 0 hours 0 minutes and 11.38 seconds (11.38s).
+[0m19:44:58.096449 [debug] [MainThread]: Command end result
+[0m19:44:58.337142 [debug] [MainThread]: Wrote artifact WritableManifest to E:\ING5\DataOps\dataops-tech-trends\target\manifest.json
+[0m19:44:58.349090 [debug] [MainThread]: Wrote artifact SemanticManifest to E:\ING5\DataOps\dataops-tech-trends\target\semantic_manifest.json
+[0m19:44:58.361569 [debug] [MainThread]: Wrote artifact OsiDocument to E:\ING5\DataOps\dataops-tech-trends\target\osi_document.json
+[0m19:44:58.394955 [debug] [MainThread]: Wrote artifact RunExecutionResult to E:\ING5\DataOps\dataops-tech-trends\target\run_results.json
+[0m19:44:58.396675 [info ] [MainThread]: 
+[0m19:44:58.398447 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:44:58.400078 [info ] [MainThread]: 
+[0m19:44:58.401964 [info ] [MainThread]: Done. PASS=13 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=13
+[0m19:44:58.406802 [debug] [MainThread]: Command `dbt build` succeeded at 19:44:58.406331 after 22.07 seconds
+[0m19:44:58.408266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF526B9B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF48DFE30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013FF654CB30>]}
+[0m19:44:58.409275 [debug] [MainThread]: Flushing usage events
+[0m19:45:00.276807 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:04:44.692250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F639065FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63B727ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63B727B10>]}
+
+
+============================== 15:04:44.776431 | e88a9c6a-f29d-48bd-a81c-391939011f2c ==============================
+[0m15:04:44.776431 [info ] [MainThread]: Running with dbt=1.12.7
+[0m15:04:44.778347 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'E:\\ING5\\DataOps\\dataops-tech-trends', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'E:\\ING5\\DataOps\\dataops-tech-trends\\logs'}
+[0m15:04:46.007042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F6395C2060>]}
+[0m15:04:46.152884 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63B6BA690>]}
+[0m15:04:46.159787 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m15:04:47.117526 [debug] [MainThread]: checksum: 5cf91663ae8714f1da76719ee10747bdef7eecc369445ef8b9a85a7df655b877, vars: {}, profile: tech_trends, target: dev, version: 1.12.7
+[0m15:04:50.455636 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:04:50.456748 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:04:50.457570 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:04:50.492686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63BE46650>]}
+[0m15:04:51.263540 [debug] [MainThread]: Wrote artifact WritableManifest to E:\ING5\DataOps\dataops-tech-trends\target\manifest.json
+[0m15:04:51.311123 [debug] [MainThread]: Wrote artifact SemanticManifest to E:\ING5\DataOps\dataops-tech-trends\target\semantic_manifest.json
+[0m15:04:51.595699 [debug] [MainThread]: Wrote artifact OsiDocument to E:\ING5\DataOps\dataops-tech-trends\target\osi_document.json
+[0m15:04:51.804718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63BFFA120>]}
+[0m15:04:51.806101 [info ] [MainThread]: Found 7 models, 6 data tests, 1 source, 511 macros
+[0m15:04:51.810924 [info ] [MainThread]: 
+[0m15:04:51.811927 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:04:51.813396 [info ] [MainThread]: 
+[0m15:04:51.814796 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:04:51.823286 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse'
+[0m15:04:57.918805 [debug] [ThreadPool]: Using duckdb connection "list_warehouse"
+[0m15:04:57.919803 [debug] [ThreadPool]: On list_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "list_warehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"warehouse"'
+    
+  
+  
+[0m15:04:57.920539 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:58.000032 [debug] [ThreadPool]: SQL status: OK in 0.079 seconds
+[0m15:04:58.002684 [debug] [ThreadPool]: On list_warehouse: Close
+[0m15:04:58.004253 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_warehouse, now create_warehouse_main)
+[0m15:04:58.005193 [debug] [ThreadPool]: Creating schema "database: "warehouse"
+schema: "main"
+"
+[0m15:04:58.014647 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m15:04:58.015275 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='warehouse'
+        and type != 'duckdb'
+    
+  
+[0m15:04:58.015721 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:04:58.036169 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m15:04:58.038379 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m15:04:58.039064 [debug] [ThreadPool]: On create_warehouse_main: BEGIN
+[0m15:04:58.040063 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:04:58.040591 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m15:04:58.041033 [debug] [ThreadPool]: On create_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "create_warehouse_main"} */
+
+    
+    
+        create schema if not exists "warehouse"."main"
+    
+[0m15:04:58.042041 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:04:58.043479 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m15:04:58.044132 [debug] [ThreadPool]: Using duckdb connection "create_warehouse_main"
+[0m15:04:58.044561 [debug] [ThreadPool]: On create_warehouse_main: COMMIT
+[0m15:04:58.045494 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:04:58.046046 [debug] [ThreadPool]: On create_warehouse_main: Close
+[0m15:04:58.049233 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_warehouse_main'
+[0m15:04:58.057113 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m15:04:58.057698 [debug] [ThreadPool]: On list_warehouse_main: BEGIN
+[0m15:04:58.058141 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:58.059177 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:04:58.059709 [debug] [ThreadPool]: Using duckdb connection "list_warehouse_main"
+[0m15:04:58.060151 [debug] [ThreadPool]: On list_warehouse_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "connection_name": "list_warehouse_main"} */
+select
+      'warehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'warehouse'
+  
+[0m15:04:58.091085 [debug] [ThreadPool]: SQL status: OK in 0.030 seconds
+[0m15:04:58.093361 [debug] [ThreadPool]: On list_warehouse_main: ROLLBACK
+[0m15:04:58.094485 [debug] [ThreadPool]: On list_warehouse_main: Close
+[0m15:04:58.097961 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C0811D0>]}
+[0m15:04:58.098985 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:04:58.099486 [debug] [MainThread]: On master: BEGIN
+[0m15:04:58.099895 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:04:58.100951 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:04:58.101532 [debug] [MainThread]: On master: COMMIT
+[0m15:04:58.102338 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:04:58.102919 [debug] [MainThread]: On master: COMMIT
+[0m15:04:58.103822 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:04:58.104337 [debug] [MainThread]: On master: Close
+[0m15:04:58.114945 [debug] [Thread-1 (]: Began running node model.tech_trends.stg_hn_stories
+[0m15:04:58.115864 [info ] [Thread-1 (]: 1 of 13 START sql view model main.stg_hn_stories ............................... [RUN]
+[0m15:04:58.117122 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.tech_trends.stg_hn_stories'
+[0m15:04:58.117897 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stg_hn_stories
+[0m15:04:58.136150 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stg_hn_stories"
+[0m15:04:58.138920 [debug] [Thread-1 (]: Began executing node model.tech_trends.stg_hn_stories
+[0m15:04:58.142475 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.143715 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+select database_name, type from duckdb_databases()
+[0m15:04:58.144667 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:04:58.147369 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:58.149659 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.150406 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m15:04:58.164946 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m15:04:58.235913 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stg_hn_stories"
+[0m15:04:58.237764 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.238548 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: BEGIN
+[0m15:04:58.239774 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.240443 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.240975 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+  
+  create view "warehouse"."main"."stg_hn_stories__dbt_tmp" as (
+    -- Staging: repair what can be repaired. No row is removed here.
+select
+    story_id,
+    nullif(trim(title), '')   as title,
+    url,
+    author,
+    points,
+    num_comments,
+    created_at,
+    _loaded_at
+from "warehouse"."raw"."hn_stories"
+  );
+
+[0m15:04:58.243230 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:04:58.252747 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.253998 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+alter view "warehouse"."main"."stg_hn_stories" rename to "stg_hn_stories__dbt_backup"
+[0m15:04:58.255745 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.261242 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.262356 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+alter view "warehouse"."main"."stg_hn_stories__dbt_tmp" rename to "stg_hn_stories"
+[0m15:04:58.264085 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.290124 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: COMMIT
+[0m15:04:58.290869 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.291378 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: COMMIT
+[0m15:04:58.320696 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m15:04:58.335400 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stg_hn_stories"
+[0m15:04:58.337062 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stg_hn_stories"} */
+
+      drop view if exists "warehouse"."main"."stg_hn_stories__dbt_backup" cascade
+    
+[0m15:04:58.367262 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m15:04:58.379523 [debug] [Thread-1 (]: On model.tech_trends.stg_hn_stories: Close
+[0m15:04:58.389561 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C44AC30>]}
+[0m15:04:58.391432 [info ] [Thread-1 (]: 1 of 13 OK created sql view model main.stg_hn_stories .......................... [[32mOK[0m in 0.27s]
+[0m15:04:58.393739 [debug] [Thread-1 (]: Finished running node model.tech_trends.stg_hn_stories
+[0m15:04:58.395838 [debug] [Thread-1 (]: Began running node model.tech_trends.int_hn_stories_checked
+[0m15:04:58.397574 [info ] [Thread-1 (]: 2 of 13 START sql view model main.int_hn_stories_checked ....................... [RUN]
+[0m15:04:58.399973 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stg_hn_stories, now model.tech_trends.int_hn_stories_checked)
+[0m15:04:58.401438 [debug] [Thread-1 (]: Began compiling node model.tech_trends.int_hn_stories_checked
+[0m15:04:58.407079 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.409628 [debug] [Thread-1 (]: Began executing node model.tech_trends.int_hn_stories_checked
+[0m15:04:58.418352 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.421653 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.423752 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: BEGIN
+[0m15:04:58.425717 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:58.430297 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m15:04:58.433433 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.435731 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+
+  
+  create view "warehouse"."main"."int_hn_stories_checked__dbt_tmp" as (
+    -- Quality rules. The first rule that matches wins.
+select
+    *,
+    case
+        when title is null                                      then 'missing_title'
+        when points is null or points < 0                       then 'invalid_points'
+        when num_comments < 0                                   then 'invalid_comments'
+        when created_at is null
+          or created_at > timezone('UTC', current_timestamp) + interval 1 hour
+                                                                then 'invalid_date'
+    end as reject_reason
+from "warehouse"."main"."stg_hn_stories"
+  );
+
+[0m15:04:58.480401 [debug] [Thread-1 (]: SQL status: OK in 0.043 seconds
+[0m15:04:58.487551 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.489456 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+alter view "warehouse"."main"."int_hn_stories_checked" rename to "int_hn_stories_checked__dbt_backup"
+[0m15:04:58.492536 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.498636 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.499778 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+alter view "warehouse"."main"."int_hn_stories_checked__dbt_tmp" rename to "int_hn_stories_checked"
+[0m15:04:58.502526 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.512452 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: COMMIT
+[0m15:04:58.514582 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.516485 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: COMMIT
+[0m15:04:58.558802 [debug] [Thread-1 (]: SQL status: OK in 0.041 seconds
+[0m15:04:58.563348 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.int_hn_stories_checked"
+[0m15:04:58.564436 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.int_hn_stories_checked"} */
+
+      drop view if exists "warehouse"."main"."int_hn_stories_checked__dbt_backup" cascade
+    
+[0m15:04:58.605509 [debug] [Thread-1 (]: SQL status: OK in 0.040 seconds
+[0m15:04:58.609100 [debug] [Thread-1 (]: On model.tech_trends.int_hn_stories_checked: Close
+[0m15:04:58.610660 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C05B1D0>]}
+[0m15:04:58.612267 [info ] [Thread-1 (]: 2 of 13 OK created sql view model main.int_hn_stories_checked .................. [[32mOK[0m in 0.21s]
+[0m15:04:58.614443 [debug] [Thread-1 (]: Finished running node model.tech_trends.int_hn_stories_checked
+[0m15:04:58.616571 [debug] [Thread-1 (]: Began running node test.tech_trends.assert_reject_rate_below_20_percent
+[0m15:04:58.617741 [info ] [Thread-1 (]: 3 of 13 START test assert_reject_rate_below_20_percent ......................... [RUN]
+[0m15:04:58.620462 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.int_hn_stories_checked, now test.tech_trends.assert_reject_rate_below_20_percent)
+[0m15:04:58.621888 [debug] [Thread-1 (]: Began compiling node test.tech_trends.assert_reject_rate_below_20_percent
+[0m15:04:58.629254 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m15:04:58.631861 [debug] [Thread-1 (]: Began executing node test.tech_trends.assert_reject_rate_below_20_percent
+[0m15:04:58.634831 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m15:04:58.637187 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_reject_rate_below_20_percent"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('warehouse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m15:04:58.638433 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:58.641984 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:58.745735 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m15:04:58.752309 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m15:04:58.755464 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: BEGIN
+[0m15:04:58.758398 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:58.760393 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_reject_rate_below_20_percent"
+[0m15:04:58.762438 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_reject_rate_below_20_percent"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Stop the chain if more than 20 % of the rows were rejected.
+select
+    count(*) filter (where reject_reason is not null) as n_rejected,
+    count(*) as n_total
+from "warehouse"."main"."int_hn_stories_checked"
+having count(*) filter (where reject_reason is not null) > 0.20 * count(*)
+  
+  
+      
+    ) dbt_internal_test
+[0m15:04:58.849873 [debug] [Thread-1 (]: SQL status: OK in 0.085 seconds
+[0m15:04:58.865195 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: ROLLBACK
+[0m15:04:58.867949 [debug] [Thread-1 (]: On test.tech_trends.assert_reject_rate_below_20_percent: Close
+[0m15:04:58.870467 [info ] [Thread-1 (]: 3 of 13 PASS assert_reject_rate_below_20_percent ............................... [[32mPASS[0m in 0.25s]
+[0m15:04:58.872747 [debug] [Thread-1 (]: Finished running node test.tech_trends.assert_reject_rate_below_20_percent
+[0m15:04:58.874525 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_clean
+[0m15:04:58.875874 [info ] [Thread-1 (]: 4 of 13 START sql table model main.stories_clean ............................... [RUN]
+[0m15:04:58.878284 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.assert_reject_rate_below_20_percent, now model.tech_trends.stories_clean)
+[0m15:04:58.879587 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_clean
+[0m15:04:58.886253 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_clean"
+[0m15:04:58.891065 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_clean
+[0m15:04:59.132921 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_clean"
+[0m15:04:59.137380 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.139174 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: BEGIN
+[0m15:04:59.140158 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:59.141863 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:04:59.142938 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.143890 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_clean__dbt_tmp"
+  
+    
+    as (
+      select * exclude (reject_reason)
+from "warehouse"."main"."int_hn_stories_checked"
+where reject_reason is null
+    );
+    
+  
+[0m15:04:59.161893 [debug] [Thread-1 (]: SQL status: OK in 0.017 seconds
+[0m15:04:59.182095 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.184657 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_clean'
+  
+[0m15:04:59.191816 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.209184 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.210282 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+alter table "warehouse"."main"."stories_clean" rename to "stories_clean__dbt_backup"
+[0m15:04:59.212163 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:59.217536 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.218867 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+alter table "warehouse"."main"."stories_clean__dbt_tmp" rename to "stories_clean"
+[0m15:04:59.222999 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:04:59.245395 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: COMMIT
+[0m15:04:59.246509 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.247437 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: COMMIT
+[0m15:04:59.299708 [debug] [Thread-1 (]: SQL status: OK in 0.051 seconds
+[0m15:04:59.306475 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_clean"
+[0m15:04:59.307780 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_clean"} */
+
+      drop table if exists "warehouse"."main"."stories_clean__dbt_backup" cascade
+    
+[0m15:04:59.336727 [debug] [Thread-1 (]: SQL status: OK in 0.027 seconds
+[0m15:04:59.345021 [debug] [Thread-1 (]: On model.tech_trends.stories_clean: Close
+[0m15:04:59.347564 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C03BE30>]}
+[0m15:04:59.350355 [info ] [Thread-1 (]: 4 of 13 OK created sql table model main.stories_clean .......................... [[32mOK[0m in 0.47s]
+[0m15:04:59.354835 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_clean
+[0m15:04:59.356990 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_rejected
+[0m15:04:59.359397 [info ] [Thread-1 (]: 5 of 13 START sql table model main.stories_rejected ............................ [RUN]
+[0m15:04:59.361497 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_clean, now model.tech_trends.stories_rejected)
+[0m15:04:59.362794 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_rejected
+[0m15:04:59.367651 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_rejected"
+[0m15:04:59.371347 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_rejected
+[0m15:04:59.379843 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_rejected"
+[0m15:04:59.382508 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.384601 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: BEGIN
+[0m15:04:59.386982 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:59.392145 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m15:04:59.394699 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.397317 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_rejected__dbt_tmp"
+  
+    
+    as (
+      select *
+from "warehouse"."main"."int_hn_stories_checked"
+where reject_reason is not null
+    );
+    
+  
+[0m15:04:59.416533 [debug] [Thread-1 (]: SQL status: OK in 0.017 seconds
+[0m15:04:59.424740 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.427082 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_rejected'
+  
+[0m15:04:59.430860 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:04:59.442349 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.444557 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+alter table "warehouse"."main"."stories_rejected" rename to "stories_rejected__dbt_backup"
+[0m15:04:59.488394 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:04:59.499150 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.501258 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+alter table "warehouse"."main"."stories_rejected__dbt_tmp" rename to "stories_rejected"
+[0m15:04:59.507684 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.520630 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: COMMIT
+[0m15:04:59.521913 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.523316 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: COMMIT
+[0m15:04:59.560481 [debug] [Thread-1 (]: SQL status: OK in 0.036 seconds
+[0m15:04:59.565741 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_rejected"
+[0m15:04:59.567760 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_rejected"} */
+
+      drop table if exists "warehouse"."main"."stories_rejected__dbt_backup" cascade
+    
+[0m15:04:59.664640 [debug] [Thread-1 (]: SQL status: OK in 0.095 seconds
+[0m15:04:59.671803 [debug] [Thread-1 (]: On model.tech_trends.stories_rejected: Close
+[0m15:04:59.674653 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63D46E210>]}
+[0m15:04:59.677497 [info ] [Thread-1 (]: 5 of 13 OK created sql table model main.stories_rejected ....................... [[32mOK[0m in 0.31s]
+[0m15:04:59.680011 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_rejected
+[0m15:04:59.681161 [debug] [Thread-1 (]: Began running node test.tech_trends.assert_points_non_negative
+[0m15:04:59.682351 [info ] [Thread-1 (]: 6 of 13 START test assert_points_non_negative .................................. [RUN]
+[0m15:04:59.684108 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_rejected, now test.tech_trends.assert_points_non_negative)
+[0m15:04:59.685847 [debug] [Thread-1 (]: Began compiling node test.tech_trends.assert_points_non_negative
+[0m15:04:59.694674 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.assert_points_non_negative"
+[0m15:04:59.697670 [debug] [Thread-1 (]: Began executing node test.tech_trends.assert_points_non_negative
+[0m15:04:59.705592 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.assert_points_non_negative"
+[0m15:04:59.710117 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_points_non_negative"
+[0m15:04:59.712540 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: BEGIN
+[0m15:04:59.714586 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:59.718225 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.720531 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.assert_points_non_negative"
+[0m15:04:59.722988 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.assert_points_non_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- A data test passes when it returns no rows.
+select story_id, points
+from "warehouse"."main"."stories_clean"
+where points < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m15:04:59.728900 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.732976 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: ROLLBACK
+[0m15:04:59.734649 [debug] [Thread-1 (]: On test.tech_trends.assert_points_non_negative: Close
+[0m15:04:59.739421 [info ] [Thread-1 (]: 6 of 13 PASS assert_points_non_negative ........................................ [[32mPASS[0m in 0.05s]
+[0m15:04:59.743451 [debug] [Thread-1 (]: Finished running node test.tech_trends.assert_points_non_negative
+[0m15:04:59.745607 [debug] [Thread-1 (]: Began running node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m15:04:59.747433 [info ] [Thread-1 (]: 7 of 13 START test not_null_stories_clean_story_id ............................. [RUN]
+[0m15:04:59.749199 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.assert_points_non_negative, now test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e)
+[0m15:04:59.750451 [debug] [Thread-1 (]: Began compiling node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m15:04:59.809190 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m15:04:59.812909 [debug] [Thread-1 (]: Began executing node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m15:04:59.822316 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m15:04:59.826413 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m15:04:59.828513 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: BEGIN
+[0m15:04:59.830266 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:59.832798 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.833867 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"
+[0m15:04:59.834828 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select story_id
+from "warehouse"."main"."stories_clean"
+where story_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:04:59.841132 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m15:04:59.844874 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: ROLLBACK
+[0m15:04:59.846513 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e: Close
+[0m15:04:59.848120 [info ] [Thread-1 (]: 7 of 13 PASS not_null_stories_clean_story_id ................................... [[32mPASS[0m in 0.10s]
+[0m15:04:59.850348 [debug] [Thread-1 (]: Finished running node test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e
+[0m15:04:59.851497 [debug] [Thread-1 (]: Began running node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m15:04:59.855166 [info ] [Thread-1 (]: 8 of 13 START test not_null_stories_clean_title ................................ [RUN]
+[0m15:04:59.858145 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.not_null_stories_clean_story_id.82b3c21c1e, now test.tech_trends.not_null_stories_clean_title.3f8531e10d)
+[0m15:04:59.860257 [debug] [Thread-1 (]: Began compiling node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m15:04:59.897179 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m15:04:59.901000 [debug] [Thread-1 (]: Began executing node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m15:04:59.912956 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m15:04:59.916856 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m15:04:59.919337 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: BEGIN
+[0m15:04:59.923120 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:04:59.926249 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:04:59.928427 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.not_null_stories_clean_title.3f8531e10d"
+[0m15:04:59.931303 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.not_null_stories_clean_title.3f8531e10d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select title
+from "warehouse"."main"."stories_clean"
+where title is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:04:59.938864 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m15:04:59.946099 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: ROLLBACK
+[0m15:04:59.948586 [debug] [Thread-1 (]: On test.tech_trends.not_null_stories_clean_title.3f8531e10d: Close
+[0m15:04:59.950244 [info ] [Thread-1 (]: 8 of 13 PASS not_null_stories_clean_title ...................................... [[32mPASS[0m in 0.09s]
+[0m15:04:59.955885 [debug] [Thread-1 (]: Finished running node test.tech_trends.not_null_stories_clean_title.3f8531e10d
+[0m15:04:59.958563 [debug] [Thread-1 (]: Began running node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m15:04:59.960488 [info ] [Thread-1 (]: 9 of 13 START test unique_stories_clean_story_id ............................... [RUN]
+[0m15:04:59.962229 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.not_null_stories_clean_title.3f8531e10d, now test.tech_trends.unique_stories_clean_story_id.1714b62585)
+[0m15:04:59.963802 [debug] [Thread-1 (]: Began compiling node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m15:05:00.006319 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m15:05:00.010015 [debug] [Thread-1 (]: Began executing node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m15:05:00.016013 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m15:05:00.020472 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m15:05:00.022777 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: BEGIN
+[0m15:05:00.024871 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:05:00.027672 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:05:00.028872 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_clean_story_id.1714b62585"
+[0m15:05:00.029976 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.unique_stories_clean_story_id.1714b62585"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    story_id as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."stories_clean"
+where story_id is not null
+group by story_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:05:00.101756 [debug] [Thread-1 (]: SQL status: OK in 0.070 seconds
+[0m15:05:00.110258 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: ROLLBACK
+[0m15:05:00.113092 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_clean_story_id.1714b62585: Close
+[0m15:05:00.115932 [info ] [Thread-1 (]: 9 of 13 PASS unique_stories_clean_story_id ..................................... [[32mPASS[0m in 0.15s]
+[0m15:05:00.118877 [debug] [Thread-1 (]: Finished running node test.tech_trends.unique_stories_clean_story_id.1714b62585
+[0m15:05:00.122315 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_by_hour
+[0m15:05:00.124758 [info ] [Thread-1 (]: 10 of 13 START sql table model main.stories_by_hour ............................ [RUN]
+[0m15:05:00.126939 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.unique_stories_clean_story_id.1714b62585, now model.tech_trends.stories_by_hour)
+[0m15:05:00.128418 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_by_hour
+[0m15:05:00.133087 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_by_hour"
+[0m15:05:00.137468 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_by_hour
+[0m15:05:00.147870 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_by_hour"
+[0m15:05:00.152824 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.156672 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: BEGIN
+[0m15:05:00.158865 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:05:00.162204 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m15:05:00.163371 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.164327 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_by_hour__dbt_tmp"
+  
+    
+    as (
+      select
+    hour(created_at)            as hour_utc,
+    count(*)                    as n_stories,
+    round(avg(points), 1)       as avg_points,
+    round(avg(num_comments), 1) as avg_comments
+from "warehouse"."main"."stories_clean"
+group by 1
+order by 1
+    );
+    
+  
+[0m15:05:00.220389 [debug] [Thread-1 (]: SQL status: OK in 0.055 seconds
+[0m15:05:00.226028 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.228097 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_by_hour'
+  
+[0m15:05:00.231813 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:05:00.241827 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.242928 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+alter table "warehouse"."main"."stories_by_hour" rename to "stories_by_hour__dbt_backup"
+[0m15:05:00.244844 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.258888 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.260117 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+alter table "warehouse"."main"."stories_by_hour__dbt_tmp" rename to "stories_by_hour"
+[0m15:05:00.262533 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.269337 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: COMMIT
+[0m15:05:00.271121 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.272533 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: COMMIT
+[0m15:05:00.300655 [debug] [Thread-1 (]: SQL status: OK in 0.026 seconds
+[0m15:05:00.310136 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_by_hour"
+[0m15:05:00.312235 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_by_hour"} */
+
+      drop table if exists "warehouse"."main"."stories_by_hour__dbt_backup" cascade
+    
+[0m15:05:00.347085 [debug] [Thread-1 (]: SQL status: OK in 0.033 seconds
+[0m15:05:00.351058 [debug] [Thread-1 (]: On model.tech_trends.stories_by_hour: Close
+[0m15:05:00.353731 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C35D050>]}
+[0m15:05:00.355838 [info ] [Thread-1 (]: 10 of 13 OK created sql table model main.stories_by_hour ....................... [[32mOK[0m in 0.23s]
+[0m15:05:00.358745 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_by_hour
+[0m15:05:00.359947 [debug] [Thread-1 (]: Began running node model.tech_trends.stories_per_day
+[0m15:05:00.361607 [info ] [Thread-1 (]: 11 of 13 START sql table model main.stories_per_day ............................ [RUN]
+[0m15:05:00.363685 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_by_hour, now model.tech_trends.stories_per_day)
+[0m15:05:00.365114 [debug] [Thread-1 (]: Began compiling node model.tech_trends.stories_per_day
+[0m15:05:00.370689 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.stories_per_day"
+[0m15:05:00.373592 [debug] [Thread-1 (]: Began executing node model.tech_trends.stories_per_day
+[0m15:05:00.392348 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.stories_per_day"
+[0m15:05:00.396123 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.398351 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: BEGIN
+[0m15:05:00.400158 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:05:00.403111 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:05:00.405203 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.407222 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+
+    
+
+    create  table
+      "warehouse"."main"."stories_per_day__dbt_tmp"
+  
+    
+    as (
+      -- One row per day (UTC): how many stories passed the quality rules.
+select
+    cast(created_at as date)    as day,
+    count(*)                    as n_stories,
+    round(avg(points), 1)       as avg_points
+from "warehouse"."main"."stories_clean"
+group by 1
+order by 1
+    );
+    
+  
+[0m15:05:00.434739 [debug] [Thread-1 (]: SQL status: OK in 0.025 seconds
+[0m15:05:00.440365 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.442473 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'stories_per_day'
+  
+[0m15:05:00.446665 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:05:00.458185 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.460256 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+alter table "warehouse"."main"."stories_per_day" rename to "stories_per_day__dbt_backup"
+[0m15:05:00.463358 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.475106 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.477238 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+alter table "warehouse"."main"."stories_per_day__dbt_tmp" rename to "stories_per_day"
+[0m15:05:00.480387 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.491784 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: COMMIT
+[0m15:05:00.493772 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.495667 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: COMMIT
+[0m15:05:00.538453 [debug] [Thread-1 (]: SQL status: OK in 0.041 seconds
+[0m15:05:00.542914 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.stories_per_day"
+[0m15:05:00.544003 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.stories_per_day"} */
+
+      drop table if exists "warehouse"."main"."stories_per_day__dbt_backup" cascade
+    
+[0m15:05:00.574973 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m15:05:00.578607 [debug] [Thread-1 (]: On model.tech_trends.stories_per_day: Close
+[0m15:05:00.580108 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C0C69E0>]}
+[0m15:05:00.581706 [info ] [Thread-1 (]: 11 of 13 OK created sql table model main.stories_per_day ....................... [[32mOK[0m in 0.22s]
+[0m15:05:00.583783 [debug] [Thread-1 (]: Finished running node model.tech_trends.stories_per_day
+[0m15:05:00.586342 [debug] [Thread-1 (]: Began running node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m15:05:00.588583 [info ] [Thread-1 (]: 12 of 13 START test unique_stories_by_hour_hour_utc ............................ [RUN]
+[0m15:05:00.590566 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.tech_trends.stories_per_day, now test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52)
+[0m15:05:00.592062 [debug] [Thread-1 (]: Began compiling node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m15:05:00.609129 [debug] [Thread-1 (]: Writing injected SQL for node "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m15:05:00.615060 [debug] [Thread-1 (]: Began executing node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m15:05:00.620239 [debug] [Thread-1 (]: Writing runtime sql for node "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m15:05:00.624318 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m15:05:00.627396 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: BEGIN
+[0m15:05:00.629264 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:05:00.631076 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:05:00.632087 [debug] [Thread-1 (]: Using duckdb connection "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"
+[0m15:05:00.633044 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    hour_utc as unique_field,
+    count(*) as n_records
+
+from "warehouse"."main"."stories_by_hour"
+where hour_utc is not null
+group by hour_utc
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m15:05:00.637547 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:05:00.641745 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: ROLLBACK
+[0m15:05:00.643500 [debug] [Thread-1 (]: On test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52: Close
+[0m15:05:00.645191 [info ] [Thread-1 (]: 12 of 13 PASS unique_stories_by_hour_hour_utc .................................. [[32mPASS[0m in 0.05s]
+[0m15:05:00.647272 [debug] [Thread-1 (]: Finished running node test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52
+[0m15:05:00.648445 [debug] [Thread-1 (]: Began running node model.tech_trends.assert_yesterday_is_complete
+[0m15:05:00.649997 [info ] [Thread-1 (]: 13 of 13 START sql table model main.assert_yesterday_is_complete ............... [RUN]
+[0m15:05:00.652547 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.tech_trends.unique_stories_by_hour_hour_utc.0b929c2f52, now model.tech_trends.assert_yesterday_is_complete)
+[0m15:05:00.654383 [debug] [Thread-1 (]: Began compiling node model.tech_trends.assert_yesterday_is_complete
+[0m15:05:00.659828 [debug] [Thread-1 (]: Writing injected SQL for node "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.662736 [debug] [Thread-1 (]: Began executing node model.tech_trends.assert_yesterday_is_complete
+[0m15:05:00.672181 [debug] [Thread-1 (]: Writing runtime sql for node "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.674927 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.677071 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: BEGIN
+[0m15:05:00.679682 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:05:00.685447 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m15:05:00.687658 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.690305 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+
+    
+
+    create  table
+      "warehouse"."main"."assert_yesterday_is_complete__dbt_tmp"
+  
+    
+    as (
+      
+-- Completeness: yesterday (UTC) must have at least 500 stories.
+-- The test fails (returns a row) if yesterday is missing or too small.
+select
+    current_date - 1                       as day,
+    coalesce(max(n_stories), 0)            as n_stories
+from "warehouse"."main"."stories_per_day"
+where day = current_date - 1
+having coalesce(max(n_stories), 0) < 500
+    );
+    
+  
+[0m15:05:00.696513 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m15:05:00.699475 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.700565 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'warehouse'
+      AND schema_name = 'main'
+      AND table_name = 'assert_yesterday_is_complete'
+  
+[0m15:05:00.704587 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m15:05:00.712745 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.713828 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+alter table "warehouse"."main"."assert_yesterday_is_complete" rename to "assert_yesterday_is_complete__dbt_backup"
+[0m15:05:00.715829 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.727554 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.729687 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+alter table "warehouse"."main"."assert_yesterday_is_complete__dbt_tmp" rename to "assert_yesterday_is_complete"
+[0m15:05:00.732730 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:05:00.742480 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: COMMIT
+[0m15:05:00.744558 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.746526 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: COMMIT
+[0m15:05:00.776807 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m15:05:00.781048 [debug] [Thread-1 (]: Using duckdb connection "model.tech_trends.assert_yesterday_is_complete"
+[0m15:05:00.782116 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "tech_trends", "target_name": "dev", "node_id": "model.tech_trends.assert_yesterday_is_complete"} */
+
+      drop table if exists "warehouse"."main"."assert_yesterday_is_complete__dbt_backup" cascade
+    
+[0m15:05:00.812271 [debug] [Thread-1 (]: SQL status: OK in 0.029 seconds
+[0m15:05:00.815812 [debug] [Thread-1 (]: On model.tech_trends.assert_yesterday_is_complete: Close
+[0m15:05:00.817301 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'e88a9c6a-f29d-48bd-a81c-391939011f2c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C394350>]}
+[0m15:05:00.819838 [info ] [Thread-1 (]: 13 of 13 OK created sql table model main.assert_yesterday_is_complete .......... [[32mOK[0m in 0.17s]
+[0m15:05:00.824753 [debug] [Thread-1 (]: Finished running node model.tech_trends.assert_yesterday_is_complete
+[0m15:05:00.829544 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:05:00.830548 [debug] [MainThread]: On master: BEGIN
+[0m15:05:00.831355 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:05:00.832968 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m15:05:00.833892 [debug] [MainThread]: On master: COMMIT
+[0m15:05:00.834921 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:05:00.836461 [debug] [MainThread]: On master: COMMIT
+[0m15:05:00.838334 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:05:00.839707 [debug] [MainThread]: On master: Close
+[0m15:05:00.840971 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:05:00.841869 [debug] [MainThread]: Connection 'create_warehouse_main' was properly closed.
+[0m15:05:00.842612 [debug] [MainThread]: Connection 'list_warehouse_main' was properly closed.
+[0m15:05:00.843322 [debug] [MainThread]: Connection 'model.tech_trends.assert_yesterday_is_complete' was properly closed.
+[0m15:05:00.844321 [info ] [MainThread]: 
+[0m15:05:00.845971 [info ] [MainThread]: Finished running 5 table models, 6 data tests, 2 view models in 0 hours 0 minutes and 9.03 seconds (9.03s).
+[0m15:05:00.857485 [debug] [MainThread]: Command end result
+[0m15:05:00.979076 [debug] [MainThread]: Wrote artifact WritableManifest to E:\ING5\DataOps\dataops-tech-trends\target\manifest.json
+[0m15:05:00.987000 [debug] [MainThread]: Wrote artifact SemanticManifest to E:\ING5\DataOps\dataops-tech-trends\target\semantic_manifest.json
+[0m15:05:00.994570 [debug] [MainThread]: Wrote artifact OsiDocument to E:\ING5\DataOps\dataops-tech-trends\target\osi_document.json
+[0m15:05:01.015603 [debug] [MainThread]: Wrote artifact RunExecutionResult to E:\ING5\DataOps\dataops-tech-trends\target\run_results.json
+[0m15:05:01.016659 [info ] [MainThread]: 
+[0m15:05:01.018321 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:05:01.020773 [info ] [MainThread]: 
+[0m15:05:01.023773 [info ] [MainThread]: Done. PASS=13 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=13
+[0m15:05:01.029890 [debug] [MainThread]: Command `dbt build` succeeded at 15:05:01.029322 after 16.80 seconds
+[0m15:05:01.031687 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C01E8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63BFE3110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F63C055F10>]}
+[0m15:05:01.033470 [debug] [MainThread]: Flushing usage events
+[0m15:05:02.515573 [debug] [MainThread]: An error was encountered while trying to flush usage events
