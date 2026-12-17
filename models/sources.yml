@@ -6,3 +6,13 @@ sources:
     tables:
       - name: hn_stories
         description: One row per Hacker News story, loaded by run_ingestion.py
+        config:
+          loaded_at_field: _loaded_at
+          freshness:
+            warn_after: {count: 26, period: hour}
+            error_after: {count: 48, period: hour}
+        columns:
+          - name: story_id
+            data_tests:
+              - unique
+              - not_null

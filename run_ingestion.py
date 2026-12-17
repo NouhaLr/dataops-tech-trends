@@ -4,7 +4,7 @@ from ingestion.hn import fetch_stories
 from ingestion.load import load_raw
 
 
-def main(hours=24):
+def main(hours=48):
     since_ts = int(time.time()) - hours * 3600
     print(f"[1/2] Fetching stories from the last {hours}h")
     stories = fetch_stories(since_ts)
