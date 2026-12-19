@@ -1,0 +1,12 @@
+.venv/
+.git/
+__pycache__/
+.pytest_cache/
+*.duckdb*
+data/
+landing/
+target/
+logs/
+infra/
+.env
+.streamlit/

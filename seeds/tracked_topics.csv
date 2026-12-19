@@ -1,0 +1,18 @@
+topic,wikipedia_article,hn_pattern
+OpenAI,OpenAI,\b(openai|chatgpt|gpt-?[0-9]|sam altman)
+Anthropic,Anthropic,\b(anthropic|claude)\b
+Google,Google,\b(google|gemini|deepmind)\b
+Microsoft,Microsoft,\b(microsoft|azure|windows)\b
+Apple,Apple_Inc.,\b(apple|iphone|ipad|macos)\b
+Nvidia,Nvidia,\b(nvidia|cuda)\b
+Meta,Meta_Platforms,\b(meta|facebook|instagram|whatsapp|llama)\b
+AWS,Amazon_Web_Services,\b(aws|amazon web services)\b
+SpaceX,SpaceX,\b(spacex|starship|starlink)\b
+Cloudflare,Cloudflare,\bcloudflare\b
+CrowdStrike,CrowdStrike,\bcrowdstrike\b
+GitHub,GitHub,\b(github|copilot)\b
+Linux,Linux,\blinux\b
+Rust,Rust_(programming_language),\brust\b
+Python,Python_(programming_language),\bpython\b
+Bitcoin,Bitcoin,\b(bitcoin|btc)\b
+DeepSeek,DeepSeek,\bdeepseek\b

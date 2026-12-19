@@ -1,0 +1,3827 @@
+[
+ {
+  "article": "OpenAI",
+  "day": "20261101",
+  "views": 7583
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261102",
+  "views": 8865
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261103",
+  "views": 9859
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261104",
+  "views": 8450
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261105",
+  "views": 7611
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261106",
+  "views": 6868
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261107",
+  "views": 5654
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261108",
+  "views": 5270
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261109",
+  "views": 7110
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261110",
+  "views": 7878
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261111",
+  "views": 8141
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261112",
+  "views": 9055
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261113",
+  "views": 9327
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261114",
+  "views": 7163
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261115",
+  "views": 7271
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261116",
+  "views": 7922
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261117",
+  "views": 9058
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261118",
+  "views": 9918
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261119",
+  "views": 17379
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261120",
+  "views": 15006
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261121",
+  "views": 9297
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261122",
+  "views": 7599
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261123",
+  "views": 8600
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261124",
+  "views": 8625
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261125",
+  "views": 7510
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261126",
+  "views": 6583
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261127",
+  "views": 5869
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261128",
+  "views": 5092
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261129",
+  "views": 5375
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261130",
+  "views": 7038
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261201",
+  "views": 7509
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261202",
+  "views": 7814
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261203",
+  "views": 6685
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261204",
+  "views": 7497
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261205",
+  "views": 5707
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261206",
+  "views": 5910
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261207",
+  "views": 7104
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261208",
+  "views": 6694
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261209",
+  "views": 6840
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261210",
+  "views": 8030
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261211",
+  "views": 7600
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261212",
+  "views": 6048
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261213",
+  "views": 6265
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261214",
+  "views": 8626
+ },
+ {
+  "article": "OpenAI",
+  "day": "20261215",
+  "views": 9843
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261101",
+  "views": 6587
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261102",
+  "views": 8845
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261103",
+  "views": 8931
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261104",
+  "views": 7188
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261105",
+  "views": 6818
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261106",
+  "views": 6690
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261107",
+  "views": 5029
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261108",
+  "views": 4759
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261109",
+  "views": 6523
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261110",
+  "views": 13867
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261111",
+  "views": 13634
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261112",
+  "views": 12690
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261113",
+  "views": 12116
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261114",
+  "views": 8867
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261115",
+  "views": 10312
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261116",
+  "views": 13018
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261117",
+  "views": 14484
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261118",
+  "views": 23680
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261119",
+  "views": 112202
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261120",
+  "views": 89567
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261121",
+  "views": 37227
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261122",
+  "views": 20153
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261123",
+  "views": 20285
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261124",
+  "views": 18204
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261125",
+  "views": 14802
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261126",
+  "views": 11523
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261127",
+  "views": 10154
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261128",
+  "views": 8295
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261129",
+  "views": 7790
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261130",
+  "views": 10706
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261201",
+  "views": 11095
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261202",
+  "views": 8503
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261203",
+  "views": 9398
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261204",
+  "views": 8730
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261205",
+  "views": 7146
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261206",
+  "views": 6332
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261207",
+  "views": 7595
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261208",
+  "views": 7795
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261209",
+  "views": 7938
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261210",
+  "views": 13431
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261211",
+  "views": 11966
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261212",
+  "views": 8165
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261213",
+  "views": 7270
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261214",
+  "views": 13567
+ },
+ {
+  "article": "Anthropic",
+  "day": "20261215",
+  "views": 11242
+ },
+ {
+  "article": "Google",
+  "day": "20261101",
+  "views": 14482
+ },
+ {
+  "article": "Google",
+  "day": "20261102",
+  "views": 19709
+ },
+ {
+  "article": "Google",
+  "day": "20261103",
+  "views": 20555
+ },
+ {
+  "article": "Google",
+  "day": "20261104",
+  "views": 21156
+ },
+ {
+  "article": "Google",
+  "day": "20261105",
+  "views": 22191
+ },
+ {
+  "article": "Google",
+  "day": "20261106",
+  "views": 18596
+ },
+ {
+  "article": "Google",
+  "day": "20261107",
+  "views": 16970
+ },
+ {
+  "article": "Google",
+  "day": "20261108",
+  "views": 15468
+ },
+ {
+  "article": "Google",
+  "day": "20261109",
+  "views": 19181
+ },
+ {
+  "article": "Google",
+  "day": "20261110",
+  "views": 19976
+ },
+ {
+  "article": "Google",
+  "day": "20261111",
+  "views": 20206
+ },
+ {
+  "article": "Google",
+  "day": "20261112",
+  "views": 20887
+ },
+ {
+  "article": "Google",
+  "day": "20261113",
+  "views": 20203
+ },
+ {
+  "article": "Google",
+  "day": "20261114",
+  "views": 16033
+ },
+ {
+  "article": "Google",
+  "day": "20261115",
+  "views": 15475
+ },
+ {
+  "article": "Google",
+  "day": "20261116",
+  "views": 18116
+ },
+ {
+  "article": "Google",
+  "day": "20261117",
+  "views": 18849
+ },
+ {
+  "article": "Google",
+  "day": "20261118",
+  "views": 17426
+ },
+ {
+  "article": "Google",
+  "day": "20261119",
+  "views": 17195
+ },
+ {
+  "article": "Google",
+  "day": "20261120",
+  "views": 16868
+ },
+ {
+  "article": "Google",
+  "day": "20261121",
+  "views": 13816
+ },
+ {
+  "article": "Google",
+  "day": "20261122",
+  "views": 14293
+ },
+ {
+  "article": "Google",
+  "day": "20261123",
+  "views": 16861
+ },
+ {
+  "article": "Google",
+  "day": "20261124",
+  "views": 18650
+ },
+ {
+  "article": "Google",
+  "day": "20261125",
+  "views": 16127
+ },
+ {
+  "article": "Google",
+  "day": "20261126",
+  "views": 15852
+ },
+ {
+  "article": "Google",
+  "day": "20261127",
+  "views": 71241
+ },
+ {
+  "article": "Google",
+  "day": "20261128",
+  "views": 14660
+ },
+ {
+  "article": "Google",
+  "day": "20261129",
+  "views": 16550
+ },
+ {
+  "article": "Google",
+  "day": "20261130",
+  "views": 17551
+ },
+ {
+  "article": "Google",
+  "day": "20261201",
+  "views": 20279
+ },
+ {
+  "article": "Google",
+  "day": "20261202",
+  "views": 19742
+ },
+ {
+  "article": "Google",
+  "day": "20261203",
+  "views": 19126
+ },
+ {
+  "article": "Google",
+  "day": "20261204",
+  "views": 19051
+ },
+ {
+  "article": "Google",
+  "day": "20261205",
+  "views": 15193
+ },
+ {
+  "article": "Google",
+  "day": "20261206",
+  "views": 16100
+ },
+ {
+  "article": "Google",
+  "day": "20261207",
+  "views": 18143
+ },
+ {
+  "article": "Google",
+  "day": "20261208",
+  "views": 20573
+ },
+ {
+  "article": "Google",
+  "day": "20261209",
+  "views": 19536
+ },
+ {
+  "article": "Google",
+  "day": "20261210",
+  "views": 20746
+ },
+ {
+  "article": "Google",
+  "day": "20261211",
+  "views": 18864
+ },
+ {
+  "article": "Google",
+  "day": "20261212",
+  "views": 15838
+ },
+ {
+  "article": "Google",
+  "day": "20261213",
+  "views": 15908
+ },
+ {
+  "article": "Google",
+  "day": "20261214",
+  "views": 19137
+ },
+ {
+  "article": "Google",
+  "day": "20261215",
+  "views": 22819
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261101",
+  "views": 3896
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261102",
+  "views": 4534
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261103",
+  "views": 4976
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261104",
+  "views": 5122
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261105",
+  "views": 5215
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261106",
+  "views": 4364
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261107",
+  "views": 3379
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261108",
+  "views": 3567
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261109",
+  "views": 5516
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261110",
+  "views": 5045
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261111",
+  "views": 4556
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261112",
+  "views": 8628
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261113",
+  "views": 26859
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261114",
+  "views": 7589
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261115",
+  "views": 4329
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261116",
+  "views": 5005
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261117",
+  "views": 5107
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261118",
+  "views": 5263
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261119",
+  "views": 5743
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261120",
+  "views": 5351
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261121",
+  "views": 4118
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261122",
+  "views": 3896
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261123",
+  "views": 4620
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261124",
+  "views": 4819
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261125",
+  "views": 4204
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261126",
+  "views": 3540
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261127",
+  "views": 3123
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261128",
+  "views": 2830
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261129",
+  "views": 3012
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261130",
+  "views": 4002
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261201",
+  "views": 3322
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261202",
+  "views": 4156
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261203",
+  "views": 3457
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261204",
+  "views": 3699
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261205",
+  "views": 2624
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261206",
+  "views": 2914
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261207",
+  "views": 3319
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261208",
+  "views": 3626
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261209",
+  "views": 3487
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261210",
+  "views": 3298
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261211",
+  "views": 3921
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261212",
+  "views": 3594
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261213",
+  "views": 2716
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261214",
+  "views": 4307
+ },
+ {
+  "article": "Microsoft",
+  "day": "20261215",
+  "views": 3414
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261101",
+  "views": 4538
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261102",
+  "views": 5401
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261103",
+  "views": 5311
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261104",
+  "views": 5082
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261105",
+  "views": 4720
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261106",
+  "views": 4546
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261107",
+  "views": 3776
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261108",
+  "views": 3870
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261109",
+  "views": 5452
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261110",
+  "views": 5632
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261111",
+  "views": 5240
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261112",
+  "views": 8578
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261113",
+  "views": 7901
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261114",
+  "views": 5439
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261115",
+  "views": 4818
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261116",
+  "views": 5179
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261117",
+  "views": 5358
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261118",
+  "views": 5213
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261119",
+  "views": 4686
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261120",
+  "views": 4720
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261121",
+  "views": 3750
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261122",
+  "views": 3903
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261123",
+  "views": 4949
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261124",
+  "views": 5016
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261125",
+  "views": 4354
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261126",
+  "views": 4240
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261127",
+  "views": 4280
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261128",
+  "views": 4080
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261129",
+  "views": 4053
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261130",
+  "views": 4933
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261201",
+  "views": 4860
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261202",
+  "views": 6189
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261203",
+  "views": 5350
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261204",
+  "views": 4984
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261205",
+  "views": 4115
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261206",
+  "views": 4094
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261207",
+  "views": 4881
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261208",
+  "views": 4812
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261209",
+  "views": 4805
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261210",
+  "views": 4818
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261211",
+  "views": 4476
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261212",
+  "views": 4059
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261213",
+  "views": 4127
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261214",
+  "views": 4921
+ },
+ {
+  "article": "Apple_Inc.",
+  "day": "20261215",
+  "views": 4604
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261101",
+  "views": 3510
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261102",
+  "views": 4035
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261103",
+  "views": 4743
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261104",
+  "views": 4112
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261105",
+  "views": 4743
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261106",
+  "views": 4626
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261107",
+  "views": 5535
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261108",
+  "views": 17886
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261109",
+  "views": 142333
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261110",
+  "views": 123851
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261111",
+  "views": 87604
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261112",
+  "views": 366417
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261113",
+  "views": 252871
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261114",
+  "views": 110648
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261115",
+  "views": 65277
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261116",
+  "views": 57058
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261117",
+  "views": 52812
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261118",
+  "views": 42780
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261119",
+  "views": 23664
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261120",
+  "views": 18469
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261121",
+  "views": 15218
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261122",
+  "views": 11689
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261123",
+  "views": 84245
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261124",
+  "views": 89488
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261125",
+  "views": 37203
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261126",
+  "views": 22116
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261127",
+  "views": 15932
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261128",
+  "views": 11566
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261129",
+  "views": 10434
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261130",
+  "views": 11948
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261201",
+  "views": 14023
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261202",
+  "views": 13426
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261203",
+  "views": 33543
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261204",
+  "views": 38123
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261205",
+  "views": 19884
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261206",
+  "views": 12591
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261207",
+  "views": 13666
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261208",
+  "views": 12124
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261209",
+  "views": 9264
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261210",
+  "views": 11576
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261211",
+  "views": 8574
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261212",
+  "views": 4920
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261213",
+  "views": 4422
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261214",
+  "views": 5062
+ },
+ {
+  "article": "Nvidia",
+  "day": "20261215",
+  "views": 5873
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261101",
+  "views": 3043
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261102",
+  "views": 3261
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261103",
+  "views": 3171
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261104",
+  "views": 3042
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261105",
+  "views": 3357
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261106",
+  "views": 2864
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261107",
+  "views": 2955
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261108",
+  "views": 3577
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261109",
+  "views": 3440
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261110",
+  "views": 3341
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261111",
+  "views": 3358
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261112",
+  "views": 3942
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261113",
+  "views": 3765
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261114",
+  "views": 3267
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261115",
+  "views": 3844
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261116",
+  "views": 3184
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261117",
+  "views": 3006
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261118",
+  "views": 2897
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261119",
+  "views": 2959
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261120",
+  "views": 2588
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261121",
+  "views": 2623
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261122",
+  "views": 2692
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261123",
+  "views": 3094
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261124",
+  "views": 3215
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261125",
+  "views": 2928
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261126",
+  "views": 2636
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261127",
+  "views": 2797
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261128",
+  "views": 2445
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261129",
+  "views": 2513
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261130",
+  "views": 2508
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261201",
+  "views": 2572
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261202",
+  "views": 2727
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261203",
+  "views": 2777
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261204",
+  "views": 2818
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261205",
+  "views": 2405
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261206",
+  "views": 2713
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261207",
+  "views": 2604
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261208",
+  "views": 2652
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261209",
+  "views": 2642
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261210",
+  "views": 2977
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261211",
+  "views": 3276
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261212",
+  "views": 2661
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261213",
+  "views": 3206
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261214",
+  "views": 4357
+ },
+ {
+  "article": "Meta_Platforms",
+  "day": "20261215",
+  "views": 3494
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261101",
+  "views": 2055
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261102",
+  "views": 2333
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261103",
+  "views": 2316
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261104",
+  "views": 2253
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261105",
+  "views": 2337
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261106",
+  "views": 2200
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261107",
+  "views": 1964
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261108",
+  "views": 2022
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261109",
+  "views": 2252
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261110",
+  "views": 2221
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261111",
+  "views": 2186
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261112",
+  "views": 2404
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261113",
+  "views": 2441
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261114",
+  "views": 2115
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261115",
+  "views": 2077
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261116",
+  "views": 2380
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261117",
+  "views": 2391
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261118",
+  "views": 2503
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261119",
+  "views": 2382
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261120",
+  "views": 2266
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261121",
+  "views": 2005
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261122",
+  "views": 2007
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261123",
+  "views": 2315
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261124",
+  "views": 2317
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261125",
+  "views": 2235
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261126",
+  "views": 2137
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261127",
+  "views": 2185
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261128",
+  "views": 2004
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261129",
+  "views": 2090
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261130",
+  "views": 2339
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261201",
+  "views": 2530
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261202",
+  "views": 2645
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261203",
+  "views": 2329
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261204",
+  "views": 2304
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261205",
+  "views": 2084
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261206",
+  "views": 1950
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261207",
+  "views": 2301
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261208",
+  "views": 2360
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261209",
+  "views": 2284
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261210",
+  "views": 2249
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261211",
+  "views": 2174
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261212",
+  "views": 1931
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261213",
+  "views": 1985
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261214",
+  "views": 2260
+ },
+ {
+  "article": "Amazon_Web_Services",
+  "day": "20261215",
+  "views": 2214
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261101",
+  "views": 2590
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261102",
+  "views": 2919
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261103",
+  "views": 2855
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261104",
+  "views": 3116
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261105",
+  "views": 3273
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261106",
+  "views": 3178
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261107",
+  "views": 2803
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261108",
+  "views": 2489
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261109",
+  "views": 3316
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261110",
+  "views": 3211
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261111",
+  "views": 3040
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261112",
+  "views": 4212
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261113",
+  "views": 4702
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261114",
+  "views": 5974
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261115",
+  "views": 9180
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261116",
+  "views": 6654
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261117",
+  "views": 4641
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261118",
+  "views": 3951
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261119",
+  "views": 4409
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261120",
+  "views": 3839
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261121",
+  "views": 2755
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261122",
+  "views": 2529
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261123",
+  "views": 3118
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261124",
+  "views": 3347
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261125",
+  "views": 3015
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261126",
+  "views": 3405
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261127",
+  "views": 3235
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261128",
+  "views": 2553
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261129",
+  "views": 2633
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261130",
+  "views": 3359
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261201",
+  "views": 3190
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261202",
+  "views": 3448
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261203",
+  "views": 2870
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261204",
+  "views": 3086
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261205",
+  "views": 2065
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261206",
+  "views": 2213
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261207",
+  "views": 4461
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261208",
+  "views": 3606
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261209",
+  "views": 2732
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261210",
+  "views": 2599
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261211",
+  "views": 2126
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261212",
+  "views": 1925
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261213",
+  "views": 1989
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261214",
+  "views": 2411
+ },
+ {
+  "article": "SpaceX",
+  "day": "20261215",
+  "views": 2268
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261101",
+  "views": 1042
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261102",
+  "views": 1572
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261103",
+  "views": 1490
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261104",
+  "views": 1415
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261105",
+  "views": 1408
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261106",
+  "views": 1279
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261107",
+  "views": 984
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261108",
+  "views": 882
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261109",
+  "views": 1567
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261110",
+  "views": 1496
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261111",
+  "views": 1464
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261112",
+  "views": 1399
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261113",
+  "views": 1665
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261114",
+  "views": 1092
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261115",
+  "views": 1080
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261116",
+  "views": 1449
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261117",
+  "views": 1333
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261118",
+  "views": 1573
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261119",
+  "views": 1265
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261120",
+  "views": 1180
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261121",
+  "views": 903
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261122",
+  "views": 1035
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261123",
+  "views": 1143
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261124",
+  "views": 1274
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261125",
+  "views": 1225
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261126",
+  "views": 1252
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261127",
+  "views": 1109
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261128",
+  "views": 1064
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261129",
+  "views": 1022
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261130",
+  "views": 1428
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261201",
+  "views": 1364
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261202",
+  "views": 1436
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261203",
+  "views": 6008
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261204",
+  "views": 3127
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261205",
+  "views": 1706
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261206",
+  "views": 1298
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261207",
+  "views": 1499
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261208",
+  "views": 2147
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261209",
+  "views": 4018
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261210",
+  "views": 2091
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261211",
+  "views": 2007
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261212",
+  "views": 1654
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261213",
+  "views": 1349
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261214",
+  "views": 1858
+ },
+ {
+  "article": "Cloudflare",
+  "day": "20261215",
+  "views": 1860
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261101",
+  "views": 299
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261102",
+  "views": 498
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261103",
+  "views": 665
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261104",
+  "views": 643
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261105",
+  "views": 594
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261106",
+  "views": 515
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261107",
+  "views": 313
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261108",
+  "views": 315
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261109",
+  "views": 470
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261110",
+  "views": 573
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261111",
+  "views": 500
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261112",
+  "views": 834
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261113",
+  "views": 2303
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261114",
+  "views": 818
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261115",
+  "views": 475
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261116",
+  "views": 642
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261117",
+  "views": 717
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261118",
+  "views": 690
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261119",
+  "views": 580
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261120",
+  "views": 605
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261121",
+  "views": 753
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261122",
+  "views": 606
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261123",
+  "views": 3717
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261124",
+  "views": 2599
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261125",
+  "views": 1253
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261126",
+  "views": 654
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261127",
+  "views": 641
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261128",
+  "views": 377
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261129",
+  "views": 406
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261130",
+  "views": 715
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261201",
+  "views": 644
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261202",
+  "views": 639
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261203",
+  "views": 863
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261204",
+  "views": 713
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261205",
+  "views": 374
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261206",
+  "views": 336
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261207",
+  "views": 547
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261208",
+  "views": 619
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261209",
+  "views": 570
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261210",
+  "views": 652
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261211",
+  "views": 464
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261212",
+  "views": 346
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261213",
+  "views": 293
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261214",
+  "views": 579
+ },
+ {
+  "article": "CrowdStrike",
+  "day": "20261215",
+  "views": 534
+ },
+ {
+  "article": "GitHub",
+  "day": "20261101",
+  "views": 2944
+ },
+ {
+  "article": "GitHub",
+  "day": "20261102",
+  "views": 4124
+ },
+ {
+  "article": "GitHub",
+  "day": "20261103",
+  "views": 4212
+ },
+ {
+  "article": "GitHub",
+  "day": "20261104",
+  "views": 4215
+ },
+ {
+  "article": "GitHub",
+  "day": "20261105",
+  "views": 4089
+ },
+ {
+  "article": "GitHub",
+  "day": "20261106",
+  "views": 3839
+ },
+ {
+  "article": "GitHub",
+  "day": "20261107",
+  "views": 2562
+ },
+ {
+  "article": "GitHub",
+  "day": "20261108",
+  "views": 4006
+ },
+ {
+  "article": "GitHub",
+  "day": "20261109",
+  "views": 3869
+ },
+ {
+  "article": "GitHub",
+  "day": "20261110",
+  "views": 3927
+ },
+ {
+  "article": "GitHub",
+  "day": "20261111",
+  "views": 3637
+ },
+ {
+  "article": "GitHub",
+  "day": "20261112",
+  "views": 3854
+ },
+ {
+  "article": "GitHub",
+  "day": "20261113",
+  "views": 4150
+ },
+ {
+  "article": "GitHub",
+  "day": "20261114",
+  "views": 2663
+ },
+ {
+  "article": "GitHub",
+  "day": "20261115",
+  "views": 2823
+ },
+ {
+  "article": "GitHub",
+  "day": "20261116",
+  "views": 3917
+ },
+ {
+  "article": "GitHub",
+  "day": "20261117",
+  "views": 4175
+ },
+ {
+  "article": "GitHub",
+  "day": "20261118",
+  "views": 4007
+ },
+ {
+  "article": "GitHub",
+  "day": "20261119",
+  "views": 3893
+ },
+ {
+  "article": "GitHub",
+  "day": "20261120",
+  "views": 3548
+ },
+ {
+  "article": "GitHub",
+  "day": "20261121",
+  "views": 14651
+ },
+ {
+  "article": "GitHub",
+  "day": "20261122",
+  "views": 16330
+ },
+ {
+  "article": "GitHub",
+  "day": "20261123",
+  "views": 23325
+ },
+ {
+  "article": "GitHub",
+  "day": "20261124",
+  "views": 20481
+ },
+ {
+  "article": "GitHub",
+  "day": "20261125",
+  "views": 9865
+ },
+ {
+  "article": "GitHub",
+  "day": "20261126",
+  "views": 4119
+ },
+ {
+  "article": "GitHub",
+  "day": "20261127",
+  "views": 4230
+ },
+ {
+  "article": "GitHub",
+  "day": "20261128",
+  "views": 3381
+ },
+ {
+  "article": "GitHub",
+  "day": "20261129",
+  "views": 3351
+ },
+ {
+  "article": "GitHub",
+  "day": "20261130",
+  "views": 4074
+ },
+ {
+  "article": "GitHub",
+  "day": "20261201",
+  "views": 3998
+ },
+ {
+  "article": "GitHub",
+  "day": "20261202",
+  "views": 3969
+ },
+ {
+  "article": "GitHub",
+  "day": "20261203",
+  "views": 3515
+ },
+ {
+  "article": "GitHub",
+  "day": "20261204",
+  "views": 3272
+ },
+ {
+  "article": "GitHub",
+  "day": "20261205",
+  "views": 2439
+ },
+ {
+  "article": "GitHub",
+  "day": "20261206",
+  "views": 2537
+ },
+ {
+  "article": "GitHub",
+  "day": "20261207",
+  "views": 3372
+ },
+ {
+  "article": "GitHub",
+  "day": "20261208",
+  "views": 3454
+ },
+ {
+  "article": "GitHub",
+  "day": "20261209",
+  "views": 3503
+ },
+ {
+  "article": "GitHub",
+  "day": "20261210",
+  "views": 3463
+ },
+ {
+  "article": "GitHub",
+  "day": "20261211",
+  "views": 3325
+ },
+ {
+  "article": "GitHub",
+  "day": "20261212",
+  "views": 2443
+ },
+ {
+  "article": "GitHub",
+  "day": "20261213",
+  "views": 2536
+ },
+ {
+  "article": "GitHub",
+  "day": "20261214",
+  "views": 3586
+ },
+ {
+  "article": "GitHub",
+  "day": "20261215",
+  "views": 3739
+ },
+ {
+  "article": "Linux",
+  "day": "20261101",
+  "views": 2996
+ },
+ {
+  "article": "Linux",
+  "day": "20261102",
+  "views": 3432
+ },
+ {
+  "article": "Linux",
+  "day": "20261103",
+  "views": 2973
+ },
+ {
+  "article": "Linux",
+  "day": "20261104",
+  "views": 2905
+ },
+ {
+  "article": "Linux",
+  "day": "20261105",
+  "views": 3326
+ },
+ {
+  "article": "Linux",
+  "day": "20261106",
+  "views": 2619
+ },
+ {
+  "article": "Linux",
+  "day": "20261107",
+  "views": 3160
+ },
+ {
+  "article": "Linux",
+  "day": "20261108",
+  "views": 2829
+ },
+ {
+  "article": "Linux",
+  "day": "20261109",
+  "views": 2795
+ },
+ {
+  "article": "Linux",
+  "day": "20261110",
+  "views": 3262
+ },
+ {
+  "article": "Linux",
+  "day": "20261111",
+  "views": 2867
+ },
+ {
+  "article": "Linux",
+  "day": "20261112",
+  "views": 2961
+ },
+ {
+  "article": "Linux",
+  "day": "20261113",
+  "views": 3980
+ },
+ {
+  "article": "Linux",
+  "day": "20261114",
+  "views": 3610
+ },
+ {
+  "article": "Linux",
+  "day": "20261115",
+  "views": 3532
+ },
+ {
+  "article": "Linux",
+  "day": "20261116",
+  "views": 7263
+ },
+ {
+  "article": "Linux",
+  "day": "20261117",
+  "views": 8825
+ },
+ {
+  "article": "Linux",
+  "day": "20261118",
+  "views": 5682
+ },
+ {
+  "article": "Linux",
+  "day": "20261119",
+  "views": 3049
+ },
+ {
+  "article": "Linux",
+  "day": "20261120",
+  "views": 2758
+ },
+ {
+  "article": "Linux",
+  "day": "20261121",
+  "views": 2641
+ },
+ {
+  "article": "Linux",
+  "day": "20261122",
+  "views": 2951
+ },
+ {
+  "article": "Linux",
+  "day": "20261123",
+  "views": 177023
+ },
+ {
+  "article": "Linux",
+  "day": "20261124",
+  "views": 5365
+ },
+ {
+  "article": "Linux",
+  "day": "20261125",
+  "views": 3366
+ },
+ {
+  "article": "Linux",
+  "day": "20261126",
+  "views": 2595
+ },
+ {
+  "article": "Linux",
+  "day": "20261127",
+  "views": 3048
+ },
+ {
+  "article": "Linux",
+  "day": "20261128",
+  "views": 2448
+ },
+ {
+  "article": "Linux",
+  "day": "20261129",
+  "views": 3141
+ },
+ {
+  "article": "Linux",
+  "day": "20261130",
+  "views": 3467
+ },
+ {
+  "article": "Linux",
+  "day": "20261201",
+  "views": 4110
+ },
+ {
+  "article": "Linux",
+  "day": "20261202",
+  "views": 3679
+ },
+ {
+  "article": "Linux",
+  "day": "20261203",
+  "views": 3527
+ },
+ {
+  "article": "Linux",
+  "day": "20261204",
+  "views": 3411
+ },
+ {
+  "article": "Linux",
+  "day": "20261205",
+  "views": 3778
+ },
+ {
+  "article": "Linux",
+  "day": "20261206",
+  "views": 3282
+ },
+ {
+  "article": "Linux",
+  "day": "20261207",
+  "views": 3206
+ },
+ {
+  "article": "Linux",
+  "day": "20261208",
+  "views": 5009
+ },
+ {
+  "article": "Linux",
+  "day": "20261209",
+  "views": 3730
+ },
+ {
+  "article": "Linux",
+  "day": "20261210",
+  "views": 4512
+ },
+ {
+  "article": "Linux",
+  "day": "20261211",
+  "views": 4999
+ },
+ {
+  "article": "Linux",
+  "day": "20261212",
+  "views": 3519
+ },
+ {
+  "article": "Linux",
+  "day": "20261213",
+  "views": 3204
+ },
+ {
+  "article": "Linux",
+  "day": "20261214",
+  "views": 7399
+ },
+ {
+  "article": "Linux",
+  "day": "20261215",
+  "views": 19636
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261101",
+  "views": 2774
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261102",
+  "views": 3689
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261103",
+  "views": 3565
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261104",
+  "views": 3471
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261105",
+  "views": 5200
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261106",
+  "views": 5342
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261107",
+  "views": 3608
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261108",
+  "views": 3760
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261109",
+  "views": 4131
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261110",
+  "views": 4483
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261111",
+  "views": 4505
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261112",
+  "views": 4566
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261113",
+  "views": 3727
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261114",
+  "views": 3423
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261115",
+  "views": 3725
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261116",
+  "views": 3733
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261117",
+  "views": 3737
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261118",
+  "views": 3538
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261119",
+  "views": 3651
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261120",
+  "views": 3247
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261121",
+  "views": 2857
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261122",
+  "views": 2795
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261123",
+  "views": 3081
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261124",
+  "views": 4145
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261125",
+  "views": 4978
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261126",
+  "views": 4724
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261127",
+  "views": 5227
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261128",
+  "views": 4017
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261129",
+  "views": 3938
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261130",
+  "views": 3816
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261201",
+  "views": 4815
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261202",
+  "views": 4971
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261203",
+  "views": 3920
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261204",
+  "views": 3897
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261205",
+  "views": 3473
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261206",
+  "views": 3568
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261207",
+  "views": 4045
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261208",
+  "views": 4083
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261209",
+  "views": 4086
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261210",
+  "views": 4101
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261211",
+  "views": 4555
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261212",
+  "views": 4304
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261213",
+  "views": 4191
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261214",
+  "views": 5499
+ },
+ {
+  "article": "Rust_(programming_language)",
+  "day": "20261215",
+  "views": 7307
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261101",
+  "views": 3060
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261102",
+  "views": 3719
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261103",
+  "views": 3863
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261104",
+  "views": 4132
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261105",
+  "views": 5213
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261106",
+  "views": 4379
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261107",
+  "views": 3237
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261108",
+  "views": 2508
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261109",
+  "views": 3620
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261110",
+  "views": 3876
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261111",
+  "views": 3975
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261112",
+  "views": 4110
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261113",
+  "views": 3600
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261114",
+  "views": 2924
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261115",
+  "views": 3021
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261116",
+  "views": 4123
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261117",
+  "views": 4093
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261118",
+  "views": 3781
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261119",
+  "views": 3640
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261120",
+  "views": 3470
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261121",
+  "views": 2532
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261122",
+  "views": 2413
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261123",
+  "views": 3316
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261124",
+  "views": 3682
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261125",
+  "views": 4061
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261126",
+  "views": 3479
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261127",
+  "views": 3398
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261128",
+  "views": 2792
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261129",
+  "views": 2994
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261130",
+  "views": 3702
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261201",
+  "views": 4008
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261202",
+  "views": 4100
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261203",
+  "views": 3540
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261204",
+  "views": 3779
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261205",
+  "views": 2665
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261206",
+  "views": 2587
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261207",
+  "views": 4021
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261208",
+  "views": 4205
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261209",
+  "views": 3486
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261210",
+  "views": 3828
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261211",
+  "views": 3884
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261212",
+  "views": 2384
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261213",
+  "views": 2747
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261214",
+  "views": 4328
+ },
+ {
+  "article": "Python_(programming_language)",
+  "day": "20261215",
+  "views": 3920
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261101",
+  "views": 4107
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261102",
+  "views": 5206
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261103",
+  "views": 3751
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261104",
+  "views": 7955
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261105",
+  "views": 3180
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261106",
+  "views": 3815
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261107",
+  "views": 3238
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261108",
+  "views": 2767
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261109",
+  "views": 3426
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261110",
+  "views": 4359
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261111",
+  "views": 2947
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261112",
+  "views": 3121
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261113",
+  "views": 3351
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261114",
+  "views": 5482
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261115",
+  "views": 4976
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261116",
+  "views": 4096
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261117",
+  "views": 3969
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261118",
+  "views": 4450
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261119",
+  "views": 4422
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261120",
+  "views": 3838
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261121",
+  "views": 4243
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261122",
+  "views": 3474
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261123",
+  "views": 3792
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261124",
+  "views": 2694
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261125",
+  "views": 2774
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261126",
+  "views": 2406
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261127",
+  "views": 2680
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261128",
+  "views": 2693
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261129",
+  "views": 2728
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261130",
+  "views": 3373
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261201",
+  "views": 2875
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261202",
+  "views": 3206
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261203",
+  "views": 5806
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261204",
+  "views": 6006
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261205",
+  "views": 7648
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261206",
+  "views": 5695
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261207",
+  "views": 5428
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261208",
+  "views": 4504
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261209",
+  "views": 4624
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261210",
+  "views": 4295
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261211",
+  "views": 3797
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261212",
+  "views": 3702
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261213",
+  "views": 3703
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261214",
+  "views": 3679
+ },
+ {
+  "article": "Bitcoin",
+  "day": "20261215",
+  "views": 4055
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261101",
+  "views": 2932
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261102",
+  "views": 3758
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261103",
+  "views": 3620
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261104",
+  "views": 3144
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261105",
+  "views": 3223
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261106",
+  "views": 2564
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261107",
+  "views": 2035
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261108",
+  "views": 2050
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261109",
+  "views": 3012
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261110",
+  "views": 3160
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261111",
+  "views": 2940
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261112",
+  "views": 3595
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261113",
+  "views": 3127
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261114",
+  "views": 2175
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261115",
+  "views": 2172
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261116",
+  "views": 2579
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261117",
+  "views": 2242
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261118",
+  "views": 2306
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261119",
+  "views": 2336
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261120",
+  "views": 2413
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261121",
+  "views": 2083
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261122",
+  "views": 2009
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261123",
+  "views": 2894
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261124",
+  "views": 3153
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261125",
+  "views": 2880
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261126",
+  "views": 2058
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261127",
+  "views": 2024
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261128",
+  "views": 1684
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261129",
+  "views": 1651
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261130",
+  "views": 2410
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261201",
+  "views": 2428
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261202",
+  "views": 2416
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261203",
+  "views": 2252
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261204",
+  "views": 2323
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261205",
+  "views": 1830
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261206",
+  "views": 1884
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261207",
+  "views": 2105
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261208",
+  "views": 2175
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261209",
+  "views": 2337
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261210",
+  "views": 2581
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261211",
+  "views": 2280
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261212",
+  "views": 1658
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261213",
+  "views": 1721
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261214",
+  "views": 2468
+ },
+ {
+  "article": "DeepSeek",
+  "day": "20261215",
+  "views": 2414
+ }
+]

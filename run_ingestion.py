@@ -1,5 +1,5 @@
 import time
-
+import os
 from ingestion.hn import fetch_stories
 from ingestion.load import load_raw
 
@@ -11,7 +11,7 @@ def main(hours=48):
     print(f"      {len(stories)} stories fetched")
 
     print("[2/2] Loading into DuckDB")
-    total = load_raw(stories)
+    total = load_raw(stories, os.environ.get("WAREHOUSE_PATH", "warehouse.duckdb"))
     print(f"      raw.hn_stories now holds {total} rows")
 
 

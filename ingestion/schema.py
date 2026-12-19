@@ -14,3 +14,14 @@ hn_batch_schema = pa.DataFrameSchema(
     strict=True,
     coerce=True,
 )
+# Entry contract for one batch of Wikipedia pageviews.
+wiki_batch_schema = pa.DataFrameSchema(
+    {
+        "article": pa.Column(str),
+        "day": pa.Column(str, pa.Check.str_matches(r"^\d{8}$")),  # YYYYMMDD
+        "views": pa.Column("Int64", pa.Check.ge(0)),
+    },
+    strict=True,
+    coerce=True,
+    unique=["article", "day"],  # one row per article and day
+)

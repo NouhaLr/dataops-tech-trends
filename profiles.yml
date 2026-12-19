@@ -3,5 +3,5 @@ tech_trends:
   outputs:
     dev:
       type: duckdb
-      path: warehouse.duckdb
+      path: "{{ env_var('WAREHOUSE_PATH', 'warehouse.duckdb') }}"
       threads: 1
