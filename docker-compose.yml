@@ -1,16 +1,70 @@
+# The whole platform in one command:   docker compose up --build
+#   Prefect (orchestration)  http://localhost:4200   runs, logs, retries, schedule, backfill
+#   Dashboard                http://localhost:8501   what the users see (the published warehouse)
+#   MinIO (the local S3)     http://localhost:9001   landing zone + published warehouse
+
 services:
-  pipeline:
+  minio:
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z   # community build of MinIO (the official image left Docker Hub)
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      retries: 12
+
+  prefect-server:
     build: .
+    image: tech-trends-pipeline        # built once, reused by the pipeline service
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_SERVER_ANALYTICS_ENABLED: "false"
+    ports:
+      - "4200:4200"
+    volumes:
+      - prefect-data:/root/.prefect   # the run history survives a restart
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4200/api/health')"]
+      interval: 10s
+      retries: 12
+
+  pipeline:
+    image: tech-trends-pipeline
+    command: python -m flows.serve
+    environment:
+      PREFECT_API_URL: http://prefect-server:4200/api
+      WAREHOUSE_BUCKET: tech-trends-local
+      S3_ENDPOINT_URL: http://minio:9000      # the only line that changes on AWS: remove it
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      AWS_DEFAULT_REGION: us-east-1
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL:-}
     volumes:
       - ./data:/app/data
+    depends_on:
+      prefect-server:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
 
   dashboard:
-    build: .
-    command: streamlit run dashboard/app.py --server.address 0.0.0.0
+    build:
+      context: .
+      dockerfile: dashboard/Dockerfile
+    environment:
+      WAREHOUSE_PATH: /app/data/published.duckdb   # only what passed every test
     ports:
       - "8501:8501"
     volumes:
       - ./data:/app/data
-    depends_on:
-      pipeline:
-        condition: service_completed_successfully
+
+volumes:
+  minio-data:
+  prefect-data:

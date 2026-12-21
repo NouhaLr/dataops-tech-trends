@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: topic_daily
+    description: One row per topic and day, Wikipedia views and HN mentions side by side
+    columns:
+      - name: topic
+        data_tests: [not_null]
+      - name: day
+        data_tests: [not_null]
+      - name: hn_stories
+        data_tests: [not_null]
+
+  - name: tech_events
+    description: Detected events = Wikipedia spike + HN mentions around the same day
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: level
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['notable', 'majeur']
+
+  - name: tech_event_stories
+    description: HN stories linked to each detected event
+    columns:
+      - name: event_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('tech_events')
+                field: event_id
+
+unit_tests:
+  - name: spike_is_detected_only_after_enough_history
+    description: 4 calm days then a jump. Only the jump is a spike, and never before 3 days of history.
+    model: int_wiki_baseline
+    overrides:
+      vars:
+        baseline_days: 3
+        min_history_days: 3
+        spike_min_z: 3
+        spike_min_ratio: 2
+    given:
+      - input: ref('stg_wiki_pageviews')
+        rows:
+          - {wikipedia_article: Rust, day: 2026-12-01, views: 100}
+          - {wikipedia_article: Rust, day: 2026-12-02, views: 110}
+          - {wikipedia_article: Rust, day: 2026-12-03, views: 90}
+          - {wikipedia_article: Rust, day: 2026-12-04, views: 100}
+          - {wikipedia_article: Rust, day: 2026-12-05, views: 400}
+    expect:
+      rows:
+        - {day: 2026-12-01, is_spike: false}
+        - {day: 2026-12-02, is_spike: false}
+        - {day: 2026-12-03, is_spike: false}
+        - {day: 2026-12-04, is_spike: false}
+        - {day: 2026-12-05, is_spike: true}

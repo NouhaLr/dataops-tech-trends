@@ -4,6 +4,14 @@ profile: tech_trends
 
 model-paths: ["models"]
 test-paths: ["data_tests"]
+seed-paths: ["seeds"]
+
+vars:
+  baseline_days: 28          # the previous 28 days define "normal"
+  min_history_days: 14       # no verdict before 2 weeks of history
+  spike_min_z: 3             # at least 3 standard deviations above normal...
+  spike_min_ratio: 2         # ...and at least twice the normal views
+  event_min_hn_stories: 2    # and at least 2 HN stories the day before, same day or day after
 
 models:
   tech_trends:

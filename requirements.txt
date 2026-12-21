@@ -7,3 +7,4 @@ pandera[pandas]==0.36.0
 streamlit==1.68.0
 prefect==3.9.8
 boto3==1.45.5
+dbt-core==1.12.8

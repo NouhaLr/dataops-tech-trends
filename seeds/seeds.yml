@@ -1,0 +1,12 @@
+version: 2
+
+seeds:
+  - name: tracked_topics
+    description: Topics watched by the event detector (edited by hand)
+    columns:
+      - name: topic
+        data_tests: [unique, not_null]
+      - name: wikipedia_article
+        data_tests: [unique, not_null]
+      - name: hn_pattern
+        data_tests: [not_null]

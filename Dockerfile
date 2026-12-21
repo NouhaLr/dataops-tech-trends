@@ -1,19 +1,18 @@
-# syntax=docker/dockerfile:1
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 WORKDIR /app
 
+# Dependencies first: Docker caches this layer while requirements.txt and wheels/ are unchanged.
 COPY requirements.txt .
 COPY wheels/ wheels/
-# This dbt dependency downloads a 56 MB file from GitHub at install time.
-# We give it the file ourselves, so the build does not depend on that download.
-# The cache mount keeps downloaded packages between builds, even after a failed build.
-RUN --mount=type=cache,target=/root/.cache/pip \
-    pip install --no-index --find-links wheels dbt-core-experimental-parser==2.0.15 \
- && pip install --default-timeout=120 --retries 10 -r requirements.txt
+RUN pip install --no-cache-dir --default-timeout=120 --find-links=wheels -r requirements.txt
 
 COPY . .
 
-ENV WAREHOUSE_PATH=/app/data/warehouse.duckdb
+ENV WAREHOUSE_PATH=/app/data/warehouse.duckdb \
+    PUBLISHED_PATH=/app/data/published.duckdb \
+    LANDING_DIR=/app/data/landing \
+    DO_NOT_TRACK=1
 
-CMD ["sh", "-c", "mkdir -p /app/data && python run_ingestion.py && dbt build && python -m pytest"]
+# Default: run the daily pipeline once. docker compose gives each service its own command.
+CMD ["python", "-m", "flows.pipeline", "daily"]

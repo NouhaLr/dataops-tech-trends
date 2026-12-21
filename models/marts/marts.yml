@@ -5,16 +5,18 @@ models:
     description: Stories that passed every quality rule
     columns:
       - name: story_id
-        data_tests:
-          - unique
-          - not_null
+        data_tests: [unique, not_null]
       - name: title
-        data_tests:
-          - not_null
+        data_tests: [not_null]
 
   - name: stories_by_hour
     description: Activity per hour of the day (UTC)
     columns:
       - name: hour_utc
-        data_tests:
-          - unique
+        data_tests: [unique]
+
+  - name: stories_per_day
+    description: Number of clean stories per UTC day (used by the volume test)
+    columns:
+      - name: day
+        data_tests: [unique, not_null]

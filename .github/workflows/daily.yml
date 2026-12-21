@@ -1,43 +1,47 @@
-name: Daily pipeline
+name: Daily pipeline (backup trigger)
 
+# Until the platform runs on AWS (Bloc 6), GitHub starts the Prefect flow every morning.
+# The flow does everything itself: restore the warehouse from S3, ingest, test, publish to S3.
 on:
   schedule:
-    - cron: "15 5 * * *"   # every day at 05:15 UTC
-  workflow_dispatch:         # adds a "Run workflow" button to run it by hand
+    - cron: "15 5 * * *"   # remove these two lines once Prefect runs on AWS (Bloc 6)
+  workflow_dispatch:
+    inputs:
+      hn_hours:
+        description: "Hours of Hacker News to (re)load"
+        default: "48"
+      wiki_days:
+        description: "Days of Wikipedia to (re)load"
+        default: "7"
+
+permissions:
+  id-token: write
+  contents: read
 
 jobs:
   daily:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     env:
-      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-      AWS_DEFAULT_REGION: eu-north-1
-      BUCKET: ${{ vars.WAREHOUSE_BUCKET }}
+      WAREHOUSE_BUCKET: ${{ vars.WAREHOUSE_BUCKET }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      DO_NOT_TRACK: "1"
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
+      - run: pip install -r requirements.txt
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - name: Get temporary AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: eu-north-1
 
-      - name: Download the warehouse from S3
-        run: aws s3 cp "s3://$BUCKET/warehouse.duckdb" warehouse.duckdb
-
-      - name: Ingest the last 48 hours
-        run: python run_ingestion.py
-
-      - name: Save raw data to S3 right away
-        run: aws s3 cp warehouse.duckdb "s3://$BUCKET/warehouse.duckdb"
-
-      - name: Build and test (quality + volume)
-        run: dbt build
-
-      - name: Check freshness
-        run: dbt source freshness
-
-      - name: Save the rebuilt warehouse to S3
-        run: aws s3 cp warehouse.duckdb "s3://$BUCKET/warehouse.duckdb"
+      - name: Run the Prefect flow (restore, ingest, test, publish)
+        run: >
+          python -m flows.pipeline daily
+          --hn-hours "${{ inputs.hn_hours || 48 }}"
+          --wiki-days "${{ inputs.wiki_days || 7 }}"
