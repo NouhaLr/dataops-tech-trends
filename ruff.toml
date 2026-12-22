@@ -1,0 +1,8 @@
+# ruff: the Python linter used by the CI (TP4). Same rules on your PC and in GitHub.
+line-length = 120
+extend-exclude = ["wheels", "target", "logs", "dbt_packages"]
+
+[lint]
+# E/W: style errors, F: real bugs (unused import, undefined name...), I: sorted imports
+select = ["E", "W", "F", "I"]
+ignore = ["E501"]   # long lines are allowed (SQL strings, Streamlit texts)

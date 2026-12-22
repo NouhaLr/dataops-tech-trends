@@ -1,2 +1,3 @@
 -r requirements.txt
-datacontract-cli[duckdb]==1.2.11
+datacontract-cli[duckdb]==1.3.0
+ruff==0.17.8

@@ -1,28 +1,79 @@
 name: CI
 
+# Every pull request, and every merge on main. With the ruleset on main, a red PR cannot be merged.
 on:
-  push:
   pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
-  test:
+  lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
         with:
-          python-version: "3.12"
+          fetch-depth: 0   # the whole history: gitleaks also checks old commits
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Python style and obvious bugs (ruff)
+        run: pip install ruff==0.17.8 && ruff check .
+
+      - name: No secret in the repository (gitleaks)
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  python-tests:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
           cache: pip
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Unit tests
+      - run: pip install -r requirements.txt
+      - name: Unit tests (pytest), flows included
         run: python -m pytest
 
-      - name: Load the fixed sample
+  data-quality:
+    needs: python-tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Data contracts on the samples (one per source)
+        run: |
+          datacontract test --server ci contracts/hn_stories.yaml
+          datacontract test --server ci contracts/wiki_pageviews.yaml
+
+      - name: Pandera check, then load the samples
         run: python load_sample.py
 
-      - name: dbt build (without real-data volume checks)
+      - name: dbt build on the samples (models, data tests, unit test)
         run: dbt build --exclude tag:volume
+
+      - name: dbt documentation
+        run: dbt docs generate
+
+      - name: Keep the dbt results and documentation
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: dbt-results
+          path: |
+            target/run_results.json
+            target/index.html
+            target/manifest.json
+            target/catalog.json

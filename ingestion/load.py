@@ -1,5 +1,6 @@
 import duckdb
 import pandas as pd
+
 from ingestion.schema import hn_batch_schema, wiki_batch_schema
 
 COLUMNS = ["objectID", "title", "url", "author", "points", "num_comments", "created_at_i"]
