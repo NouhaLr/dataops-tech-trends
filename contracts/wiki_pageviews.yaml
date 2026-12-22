@@ -1,0 +1,66 @@
+# Data contract for the Wikipedia source: what the Wikimedia pageviews API is allowed to send us.
+version: 1.0.0
+kind: DataContract
+apiVersion: v3.2.0
+id: wiki_pageviews
+name: Wikipedia daily pageviews (Wikimedia Analytics API)
+status: active
+description:
+  purpose: >
+    Daily views of each tracked English Wikipedia article (humans only), from
+    https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/.
+    One JSON object per article and day.
+  usage: Measures public attention; a spike is half of a detected event.
+  limitations: A day is published a few hours after midnight UTC. Redirect titles have almost no views.
+
+servers:
+  - server: ci
+    type: local
+    format: json
+    delimiter: array
+    path: ./tests/fixtures/wiki_sample.json
+
+schema:
+  - name: wiki_pageviews
+    physicalType: table
+    description: One article and one day, as kept by ingestion/wiki.py.
+    properties:
+      - name: article
+        description: Exact title of the Wikipedia page, with _ instead of spaces.
+        logicalType: string
+        physicalType: string
+        required: true
+      - name: day
+        description: Day of the views, as YYYYMMDD (UTC).
+        logicalType: string
+        physicalType: string
+        required: true
+        logicalTypeOptions:
+          pattern: "^[0-9]{8}$"
+      - name: views
+        description: Number of views that day.
+        logicalType: integer
+        physicalType: bigint
+        required: true
+        logicalTypeOptions:
+          minimum: 0
+
+slaProperties:
+  - property: frequency
+    value: 1
+    unit: d
+    description: Loaded once a day by the daily pipeline (the last 7 days are asked again).
+  - property: latency
+    value: 26
+    unit: h
+    description: Freshness objective, checked by dbt source freshness and the health-check flow.
+  - property: retention
+    value: 30
+    unit: d
+    description: Old versions of the warehouse and raw files are kept 30 days in S3, then deleted.
+
+team:
+  name: tech-trends
+  members:
+    - username: NouhaLr
+      role: owner

@@ -1,5 +1,6 @@
-import sys
 import os
+import sys
+
 import duckdb
 
 con = duckdb.connect(os.environ.get("WAREHOUSE_PATH", "warehouse.duckdb"), read_only=True)

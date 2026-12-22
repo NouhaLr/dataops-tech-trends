@@ -1,5 +1,6 @@
-import time
 import os
+import time
+
 from ingestion.hn import fetch_stories
 from ingestion.load import load_raw
 

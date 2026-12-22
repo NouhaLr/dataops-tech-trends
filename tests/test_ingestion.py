@@ -1,9 +1,11 @@
 import duckdb
+import pandera.pandas as pa
 import pytest
+import requests
+
 from ingestion import hn
 from ingestion.load import load_raw
-import requests
-import pandera.pandas as pa
+
 
 def make_story(story_id, **overrides):
     """Build one fake HN story. Each test only gives the fields it wants to change."""

@@ -1,0 +1,79 @@
+# Data contract for the Hacker News source: what the Algolia API is allowed to send us.
+# Standard: ODCS (Open Data Contract Standard) v3.2, the format used in TP4.
+version: 1.0.0
+kind: DataContract
+apiVersion: v3.2.0
+id: hn_stories
+name: Hacker News stories (Algolia search API)
+status: active
+description:
+  purpose: >
+    Every story posted on Hacker News, fetched every day from
+    https://hn.algolia.com/api/v1/search_by_date. One JSON object per story.
+  usage: Counts mentions of tech topics in titles, for the event detector.
+  limitations: Titles only (no comments). The score (points) keeps changing for a few days.
+
+servers:
+  - server: ci
+    type: local
+    format: json
+    delimiter: array
+    path: ./tests/fixtures/hn_sample.json
+
+schema:
+  - name: hn_stories
+    physicalType: table
+    description: One story as returned by the API, before any transformation.
+    properties:
+      - name: objectID
+        description: Story id on Hacker News.
+        logicalType: string
+        physicalType: string
+        required: true
+        unique: true
+        primaryKey: true
+      - name: title
+        description: Title of the story (can be empty, dbt sends those to quarantine).
+        logicalType: string
+        physicalType: string
+      - name: url
+        description: Link of the story. Empty for "Ask HN" posts.
+        logicalType: string
+        physicalType: string
+      - name: author
+        description: HN username of the poster.
+        logicalType: string
+        physicalType: string
+      - name: points
+        description: Score of the story when we fetched it.
+        logicalType: integer
+        physicalType: integer
+      - name: num_comments
+        description: Number of comments when we fetched it.
+        logicalType: integer
+        physicalType: integer
+      - name: created_at_i
+        description: Creation time, in seconds since 1970-01-01 UTC.
+        logicalType: integer
+        physicalType: bigint
+        required: true
+
+slaProperties:
+  - property: frequency
+    value: 1
+    unit: d
+    description: Loaded once a day by the daily pipeline (Prefect, 05:15 UTC).
+  - property: latency
+    value: 26
+    unit: h
+    description: Freshness objective, checked by dbt source freshness and the health-check flow.
+  - property: retention
+    value: 30
+    unit: d
+    description: Old versions of the warehouse and raw files are kept 30 days in S3, then deleted.
+
+team:
+  name: tech-trends
+  members:
+    - username: NouhaLr
+      role: owner
