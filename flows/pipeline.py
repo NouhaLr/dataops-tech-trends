@@ -15,6 +15,7 @@ from pathlib import Path
 
 import requests
 from prefect import flow, get_run_logger, task
+from prefect.concurrency.sync import concurrency
 
 from ingestion import storage
 from ingestion.hn import fetch_stories
@@ -24,6 +25,7 @@ from ingestion.ops import hours_since_last_load, record_run
 from ingestion.wiki import build_session, fetch_pageviews, tracked_articles
 
 MAX_AGE_HOURS = 26   # same promise as dbt source freshness and the dashboard
+WAREHOUSE_LOCK = "warehouse"   # Prefect concurrency limit of 1, created by flows/serve.py
 
 
 def warehouse_path():
@@ -127,6 +129,13 @@ def alert_on_failure(flow, flow_run, state):
 # --- Flows ----------------------------------------------------------------------------------
 
 def _run_pipeline(name, hn_hours, wiki_days, dbt_args):
+    # DuckDB accepts only ONE writer at a time. After a restart, Prefect can launch several
+    # late runs at once: they now wait for each other instead of colliding on the file lock.
+    with concurrency(WAREHOUSE_LOCK, occupy=1):
+        _run_pipeline_alone(name, hn_hours, wiki_days, dbt_args)
+
+
+def _run_pipeline_alone(name, hn_hours, wiki_days, dbt_args):
     db = warehouse_path()
     started_at = dt.datetime.now(dt.timezone.utc)
     hn_rows = wiki_rows = 0
