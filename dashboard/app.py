@@ -155,9 +155,15 @@ hours = query("select * from main.best_hour_to_post order by hour_paris")
 if hours.empty:
     st.info("Pas encore de stories « mûres » (chargées 24 h ou plus après leur création). Reviens après deux jours de pipeline.")
 else:
-    best = hours.sort_values("median_points", ascending=False).iloc[0]
-    st.metric("Meilleure heure (Paris)", f"{int(best.hour_paris)} h", f"médiane {best.median_points:.0f} points")
-    st.bar_chart(hours, x="hour_paris", y="median_points")
+    # Most stories never take off (median 2-3 points at every hour): the share of stories
+    # that reach 100 points separates the hours much better.
+    best = hours.sort_values("pct_over_100_points", ascending=False).iloc[0]
+    st.metric(
+        "Meilleure heure (Paris)",
+        f"{int(best.hour_paris)} h",
+        f"{best.pct_over_100_points:.1f} % des stories dépassent 100 points",
+    )
+    st.bar_chart(hours, x="hour_paris", y="pct_over_100_points")
     st.caption(f"Calculé sur {int(hours['n_stories'].sum()):,} stories mûres.")
 
 # --- Section 3: data health ----------------------------------------------------
